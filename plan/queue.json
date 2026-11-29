@@ -4027,10 +4027,11 @@
     "qa": {
       "verdikt": "ok",
       "gruende": [],
-      "am": "2026-10-29T22:17:57.932Z"
+      "am": "2026-11-29T10:37:26.868Z"
     },
     "ig": null,
-    "fehler": null
+    "fehler": null,
+    "qa_versuche": 0
   },
   {
     "id": "s48",
@@ -4260,10 +4261,11 @@
     "qa": {
       "verdikt": "ok",
       "gruende": [],
-      "am": "2026-11-08T07:47:09.586Z"
+      "am": "2026-11-29T10:38:17.980Z"
     },
     "ig": null,
-    "fehler": null
+    "fehler": null,
+    "qa_versuche": 0
   },
   {
     "id": "k55",
