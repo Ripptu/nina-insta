@@ -3566,7 +3566,7 @@
     "qa": {
       "verdikt": "ok",
       "gruende": [],
-      "am": "2026-10-29T07:08:07.850Z"
+      "am": "2026-12-01T04:48:12.461Z"
     },
     "ig": null,
     "fehler": null,
@@ -4065,10 +4065,11 @@
     "qa": {
       "verdikt": "ok",
       "gruende": [],
-      "am": "2026-10-29T22:17:46.631Z"
+      "am": "2026-12-01T04:47:58.037Z"
     },
     "ig": null,
-    "fehler": null
+    "fehler": null,
+    "qa_versuche": 0
   },
   {
     "id": "v07",
