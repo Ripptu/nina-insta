@@ -3178,16 +3178,24 @@
       "#selbstfürsorge",
       "#traumasensibel"
     ],
-    "status": "geprueft",
+    "status": "veroeffentlicht",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
       "gruende": [],
       "am": "2026-11-24T01:46:28.577Z"
     },
-    "ig": null,
+    "ig": {
+      "id": "18102704108400685",
+      "permalink": "https://www.instagram.com/p/Dgarx67mkPG/",
+      "am": "2026-12-01T19:02:25.868Z"
+    },
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "fb": {
+      "id": "992738230600465_122149630928778810",
+      "am": "2026-12-01T19:02:37.632Z"
+    }
   },
   {
     "id": "k38",
