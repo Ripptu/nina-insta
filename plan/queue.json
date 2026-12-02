@@ -3493,16 +3493,24 @@
       "#traumasensibel",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "veroeffentlicht",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
       "gruende": [],
       "am": "2026-11-25T11:28:52.909Z"
     },
-    "ig": null,
+    "ig": {
+      "id": "17914467558311320",
+      "permalink": "https://www.instagram.com/p/DgdQdN1GkWA/",
+      "am": "2026-12-02T19:01:21.444Z"
+    },
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "fb": {
+      "id": "992738230600465_122149845248778810",
+      "am": "2026-12-02T19:01:33.902Z"
+    }
   },
   {
     "id": "k45",
