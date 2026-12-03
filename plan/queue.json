@@ -3539,16 +3539,24 @@
       "#grenzensetzen",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "veroeffentlicht",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
       "gruende": [],
       "am": "2026-11-26T11:04:06.565Z"
     },
-    "ig": null,
+    "ig": {
+      "id": "18125509484049155",
+      "permalink": "https://www.instagram.com/p/Dgf1wQXm_g5/",
+      "am": "2026-12-03T19:05:44.639Z"
+    },
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "fb": {
+      "id": "992738230600465_122149963364778810",
+      "am": "2026-12-03T19:06:00.596Z"
+    }
   },
   {
     "id": "k46",
