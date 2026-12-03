@@ -3658,10 +3658,11 @@
     "qa": {
       "verdikt": "ok",
       "gruende": [],
-      "am": "2026-10-29T07:05:12.105Z"
+      "am": "2026-12-03T16:43:09.598Z"
     },
     "ig": null,
-    "fehler": null
+    "fehler": null,
+    "qa_versuche": 0
   },
   {
     "id": "k49",
