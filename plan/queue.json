@@ -4298,16 +4298,24 @@
       "#beziehungsmuster",
       "#selbstmitgefühl"
     ],
-    "status": "geprueft",
+    "status": "veroeffentlicht",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
       "gruende": [],
       "am": "2026-11-29T10:38:17.980Z"
     },
-    "ig": null,
+    "ig": {
+      "id": "18058967216588874",
+      "permalink": "https://www.instagram.com/p/Dgimka5AUoj/",
+      "am": "2026-12-04T20:51:26.244Z"
+    },
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "fb": {
+      "id": "992738230600465_122150178212778810",
+      "am": "2026-12-04T20:51:42.161Z"
+    }
   },
   {
     "id": "k55",
