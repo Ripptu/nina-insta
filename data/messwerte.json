@@ -365,6 +365,12 @@
    "follower": 814,
    "gefolgt": 108,
    "beitraege": 47
+  },
+  {
+   "datum": "2026-12-05",
+   "follower": 941,
+   "gefolgt": 108,
+   "beitraege": 48
   }
  ],
  "beitraege": {
@@ -14175,6 +14181,19 @@
      "total_interactions": 8,
      "ig_reels_avg_watch_time": 4705,
      "ig_reels_video_view_total_time": 498828
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 7,
+     "kommentare": 0,
+     "reach": 97,
+     "comments": 0,
+     "saved": 1,
+     "shares": 0,
+     "views": 132,
+     "total_interactions": 8,
+     "ig_reels_avg_watch_time": 4705,
+     "ig_reels_video_view_total_time": 498828
     }
    ]
   },
@@ -14719,6 +14738,19 @@
      "total_interactions": 14,
      "follows": 0,
      "profile_visits": 3
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 12,
+     "kommentare": 1,
+     "reach": 62,
+     "comments": 1,
+     "saved": 1,
+     "shares": 0,
+     "views": 149,
+     "total_interactions": 14,
+     "follows": 0,
+     "profile_visits": 3
     }
    ]
   },
@@ -15253,6 +15285,19 @@
     },
     {
      "datum": "2026-12-04",
+     "likes": 6,
+     "kommentare": 0,
+     "reach": 97,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 153,
+     "total_interactions": 6,
+     "ig_reels_avg_watch_time": 7992,
+     "ig_reels_video_view_total_time": 823237
+    },
+    {
+     "datum": "2026-12-05",
      "likes": 6,
      "kommentare": 0,
      "reach": 97,
@@ -16843,6 +16888,19 @@
      "total_interactions": 8,
      "ig_reels_avg_watch_time": 6011,
      "ig_reels_video_view_total_time": 1088032
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 8,
+     "kommentare": 0,
+     "reach": 162,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 218,
+     "total_interactions": 8,
+     "ig_reels_avg_watch_time": 6011,
+     "ig_reels_video_view_total_time": 1088032
     }
    ]
   },
@@ -17325,6 +17383,19 @@
     },
     {
      "datum": "2026-12-04",
+     "likes": 10,
+     "kommentare": 3,
+     "reach": 62,
+     "comments": 3,
+     "saved": 0,
+     "shares": 0,
+     "views": 161,
+     "total_interactions": 13,
+     "follows": 0,
+     "profile_visits": 3
+    },
+    {
+     "datum": "2026-12-05",
      "likes": 10,
      "kommentare": 3,
      "reach": 62,
@@ -17890,6 +17961,19 @@
      "total_interactions": 9,
      "ig_reels_avg_watch_time": 6417,
      "ig_reels_video_view_total_time": 770157
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 8,
+     "kommentare": 0,
+     "reach": 107,
+     "comments": 0,
+     "saved": 0,
+     "shares": 1,
+     "views": 144,
+     "total_interactions": 9,
+     "ig_reels_avg_watch_time": 6417,
+     "ig_reels_video_view_total_time": 770157
     }
    ]
   },
@@ -18291,6 +18375,19 @@
      "total_interactions": 13,
      "follows": 0,
      "profile_visits": 0
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 12,
+     "kommentare": 0,
+     "reach": 89,
+     "comments": 0,
+     "saved": 0,
+     "shares": 1,
+     "views": 192,
+     "total_interactions": 13,
+     "follows": 0,
+     "profile_visits": 0
     }
    ]
   },
@@ -18679,6 +18776,19 @@
      "total_interactions": 9,
      "follows": 0,
      "profile_visits": 2
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 9,
+     "kommentare": 0,
+     "reach": 56,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 138,
+     "total_interactions": 9,
+     "follows": 0,
+     "profile_visits": 2
     }
    ]
   },
@@ -19054,6 +19164,19 @@
      "total_interactions": 19,
      "follows": 0,
      "profile_visits": 9
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 17,
+     "kommentare": 0,
+     "reach": 129,
+     "comments": 0,
+     "saved": 1,
+     "shares": 1,
+     "views": 291,
+     "total_interactions": 19,
+     "follows": 0,
+     "profile_visits": 9
     }
    ]
   },
@@ -19416,6 +19539,19 @@
      "total_interactions": 10,
      "ig_reels_avg_watch_time": 7759,
      "ig_reels_video_view_total_time": 1342434
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 10,
+     "kommentare": 0,
+     "reach": 163,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 221,
+     "total_interactions": 10,
+     "ig_reels_avg_watch_time": 7724,
+     "ig_reels_video_view_total_time": 1344031
     }
    ]
   },
@@ -19739,6 +19875,19 @@
      "total_interactions": 11,
      "ig_reels_avg_watch_time": 11568,
      "ig_reels_video_view_total_time": 1087396
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 11,
+     "kommentare": 0,
+     "reach": 82,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 131,
+     "total_interactions": 11,
+     "ig_reels_avg_watch_time": 11464,
+     "ig_reels_video_view_total_time": 1089142
     }
    ]
   },
@@ -20049,6 +20198,19 @@
      "total_interactions": 7,
      "follows": 0,
      "profile_visits": 0
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 7,
+     "kommentare": 0,
+     "reach": 51,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 134,
+     "total_interactions": 7,
+     "follows": 0,
+     "profile_visits": 0
     }
    ]
   },
@@ -20346,6 +20508,19 @@
      "total_interactions": 9,
      "follows": 0,
      "profile_visits": 0
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 8,
+     "kommentare": 0,
+     "reach": 82,
+     "comments": 0,
+     "saved": 0,
+     "shares": 1,
+     "views": 152,
+     "total_interactions": 9,
+     "follows": 0,
+     "profile_visits": 0
     }
    ]
   },
@@ -20630,6 +20805,19 @@
      "total_interactions": 10,
      "follows": 0,
      "profile_visits": 1
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 10,
+     "kommentare": 0,
+     "reach": 64,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 162,
+     "total_interactions": 10,
+     "follows": 0,
+     "profile_visits": 1
     }
    ]
   },
@@ -20901,6 +21089,19 @@
      "total_interactions": 8,
      "ig_reels_avg_watch_time": 9717,
      "ig_reels_video_view_total_time": 855123
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 8,
+     "kommentare": 0,
+     "reach": 79,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 119,
+     "total_interactions": 8,
+     "ig_reels_avg_watch_time": 9552,
+     "ig_reels_video_view_total_time": 859701
     }
    ]
   },
@@ -21133,6 +21334,19 @@
      "total_interactions": 7,
      "ig_reels_avg_watch_time": 8640,
      "ig_reels_video_view_total_time": 699855
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 6,
+     "kommentare": 0,
+     "reach": 73,
+     "comments": 0,
+     "saved": 0,
+     "shares": 1,
+     "views": 123,
+     "total_interactions": 7,
+     "ig_reels_avg_watch_time": 8494,
+     "ig_reels_video_view_total_time": 705005
     }
    ]
   },
@@ -21352,6 +21566,19 @@
      "total_interactions": 9,
      "follows": 0,
      "profile_visits": 0
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 9,
+     "kommentare": 0,
+     "reach": 54,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 126,
+     "total_interactions": 9,
+     "follows": 0,
+     "profile_visits": 0
     }
    ]
   },
@@ -21558,6 +21785,19 @@
      "total_interactions": 6,
      "follows": 0,
      "profile_visits": 1
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 6,
+     "kommentare": 0,
+     "reach": 45,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 101,
+     "total_interactions": 6,
+     "follows": 0,
+     "profile_visits": 1
     }
    ]
   },
@@ -21751,6 +21991,19 @@
      "total_interactions": 8,
      "follows": 0,
      "profile_visits": 1
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 7,
+     "kommentare": 0,
+     "reach": 43,
+     "comments": 0,
+     "saved": 1,
+     "shares": 0,
+     "views": 125,
+     "total_interactions": 8,
+     "follows": 0,
+     "profile_visits": 1
     }
    ]
   },
@@ -21931,6 +22184,19 @@
      "total_interactions": 7,
      "follows": 0,
      "profile_visits": 0
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 7,
+     "kommentare": 0,
+     "reach": 49,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 114,
+     "total_interactions": 7,
+     "follows": 0,
+     "profile_visits": 0
     }
    ]
   },
@@ -22072,6 +22338,19 @@
      "total_interactions": 5,
      "ig_reels_avg_watch_time": 6036,
      "ig_reels_video_view_total_time": 567402
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 5,
+     "kommentare": 0,
+     "reach": 91,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 131,
+     "total_interactions": 5,
+     "ig_reels_avg_watch_time": 5892,
+     "ig_reels_video_view_total_time": 577421
     }
    ]
   },
@@ -22200,6 +22479,19 @@
      "total_interactions": 7,
      "follows": 0,
      "profile_visits": 2
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 7,
+     "kommentare": 0,
+     "reach": 48,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 109,
+     "total_interactions": 7,
+     "follows": 0,
+     "profile_visits": 2
     }
    ]
   },
@@ -22315,6 +22607,19 @@
      "total_interactions": 5,
      "follows": 0,
      "profile_visits": 0
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 5,
+     "kommentare": 0,
+     "reach": 37,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 90,
+     "total_interactions": 5,
+     "follows": 0,
+     "profile_visits": 0
     }
    ]
   },
@@ -22417,6 +22722,19 @@
      "total_interactions": 5,
      "follows": 0,
      "profile_visits": 0
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 5,
+     "kommentare": 0,
+     "reach": 40,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 89,
+     "total_interactions": 5,
+     "follows": 0,
+     "profile_visits": 0
     }
    ]
   },
@@ -22506,6 +22824,19 @@
      "total_interactions": 6,
      "follows": 0,
      "profile_visits": 0
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 6,
+     "kommentare": 0,
+     "reach": 50,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 123,
+     "total_interactions": 6,
+     "follows": 0,
+     "profile_visits": 0
     }
    ]
   },
@@ -22553,6 +22884,19 @@
      "saved": 0,
      "shares": 0,
      "views": 80,
+     "total_interactions": 5,
+     "follows": 0,
+     "profile_visits": 1
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 5,
+     "kommentare": 0,
+     "reach": 37,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 87,
      "total_interactions": 5,
      "follows": 0,
      "profile_visits": 1
@@ -22606,6 +22950,19 @@
      "total_interactions": 5,
      "ig_reels_avg_watch_time": 6860,
      "ig_reels_video_view_total_time": 1207388
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 4,
+     "kommentare": 0,
+     "reach": 171,
+     "comments": 0,
+     "saved": 0,
+     "shares": 1,
+     "views": 210,
+     "total_interactions": 5,
+     "ig_reels_avg_watch_time": 6752,
+     "ig_reels_video_view_total_time": 1215480
     }
    ]
   },
@@ -22643,6 +23000,19 @@
      "total_interactions": 4,
      "follows": 0,
      "profile_visits": 1
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 5,
+     "kommentare": 0,
+     "reach": 40,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 109,
+     "total_interactions": 5,
+     "follows": 0,
+     "profile_visits": 1
     }
    ]
   },
@@ -22667,6 +23037,43 @@
      "total_interactions": 2,
      "follows": 0,
      "profile_visits": 0
+    },
+    {
+     "datum": "2026-12-05",
+     "likes": 4,
+     "kommentare": 0,
+     "reach": 31,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 70,
+     "total_interactions": 4,
+     "follows": 0,
+     "profile_visits": 1
+    }
+   ]
+  },
+  "18058967216588874": {
+   "id": "k51",
+   "titel": "Nach der Trennung",
+   "typ": "feed",
+   "permalink": "https://www.instagram.com/p/Dgimka5AUoj/",
+   "zeit": "2026-12-04T20:51:15+0000",
+   "kernthema": 2,
+   "angebot": "keins",
+   "verlauf": [
+    {
+     "datum": "2026-12-05",
+     "likes": 3,
+     "kommentare": 0,
+     "reach": 33,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 81,
+     "total_interactions": 3,
+     "follows": 0,
+     "profile_visits": 3
     }
    ]
   }
