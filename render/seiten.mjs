@@ -61,7 +61,7 @@ export function createSeiten(eng) {
     for (const anteil of [0.7, 1]) for (const hs of [...(PH > 1500 ? [150, 136, 122, 112] : []), 104, 94, 84, 76, 68, 62, 56, 52, 48]) kombis.push([hs, anteil])
     for (const [hs, anteil] of kombis) {
       const bs = Math.round(hs * 0.7)
-      const tip = markiert ? 88 : 0
+      const tip = markiert ? 116 : 0
       const h1 = await meas(esc(head), 960, 'hd', hs, `line-height:1.0;letter-spacing:-.04em;color:${P.h}`)
       const h2 = rest ? await meas(esc(rest), 960, 'tx', bs, `color:${P.t}`) : 0
       const need = tip + h1 + (rest ? h2 + 44 : 0) + (pill ? 130 : 0)
@@ -75,7 +75,7 @@ export function createSeiten(eng) {
       } else {
         body += `<div class="abs hd" style="left:60px;top:${yy}px;width:960px;font-size:${hs}px;line-height:1.0;letter-spacing:-.04em;color:${P.h};text-shadow:none">${esc(head)}</div>`
       }
-      yy += h1 + 44
+      yy += h1 + (markiert ? 72 : 44)
       if (rest) { body += `<div class="abs tx" style="left:60px;top:${yy}px;width:960px;font-size:${bs}px;color:${P.t};text-shadow:none">${esc(rest)}</div>`; yy += h2 + 40 }
       if (pill) body += `<div class="abs cta" style="left:60px;top:${yy}px;font-size:50px;padding:18px 44px;${P.bg === Y.BROWN ? '' : `background:${INK};color:#fff`}">${pill}</div>`
       body += dekoPlatz(raw, P, PH, y, need, lo, hi, index)

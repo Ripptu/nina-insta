@@ -4539,45 +4539,6 @@
     "fehler": null
   },
   {
-    "id": "k58",
-    "typ": "karussell",
-    "quelle": "docs/content-posts.md#Karussell 58",
-    "titel": "Warum immer die, die nicht verfügbar sind?",
-    "format": "Mehrwert",
-    "angebot": "keins",
-    "kernthema": 1,
-    "fruehestens": "2026-12-08",
-    "termin": "2026-12-08",
-    "buchquelle": "fragen-und-antworten",
-    "dateien": [
-      "out/k58/01.jpg",
-      "out/k58/02.jpg",
-      "out/k58/03.jpg",
-      "out/k58/04.jpg",
-      "out/k58/05.jpg",
-      "out/k58/06.jpg"
-    ],
-    "caption": "Warum immer die, die nicht verfügbar sind?\n\nWas vertraut ist, kann sich sicher anfühlen. Auch dann, wenn es dir nicht guttut. Anziehung folgt nicht immer dem, was dein Verstand für richtig hält.\n\nZum Mitnehmen: Frag dich: Welches Gefühl aus meinen letzten Begegnungen kenne ich schon von früher? Erkennst du das Muster, kannst du beginnen, anders zu wählen.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWelches Gefühl wiederholt sich bei dir?",
-    "hashtags": [
-      "#beziehungsmuster",
-      "#single",
-      "#dating",
-      "#selbstreflexion",
-      "#oldenburg"
-    ],
-    "status": "abgelehnt",
-    "geplant": null,
-    "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "LESBAR: Seite 2: Die fett hervorgehobene Zeile 'anfühlen.' (pinker Marker) überlappt sichtbar mit dem Beginn des nächsten Satzes 'Auch dann, wenn es dir nicht guttut.' – Textkollision, auch im Übersichtsbild deutlich erkennbar."
-      ],
-      "am": "2026-12-06T20:24:22.146Z"
-    },
-    "ig": null,
-    "fehler": null
-  },
-  {
     "id": "k59",
     "typ": "karussell",
     "quelle": "docs/content-posts.md#Karussell 59",
@@ -4796,6 +4757,39 @@
       "gruende": [],
       "am": "2026-12-06T20:24:21.255Z"
     },
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k58",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 58",
+    "titel": "Warum immer die, die nicht verfügbar sind?",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 1,
+    "fruehestens": "2026-12-08",
+    "termin": "2026-12-08",
+    "buchquelle": "fragen-und-antworten",
+    "dateien": [
+      "out/k58/01.jpg",
+      "out/k58/02.jpg",
+      "out/k58/03.jpg",
+      "out/k58/04.jpg",
+      "out/k58/05.jpg",
+      "out/k58/06.jpg"
+    ],
+    "caption": "Warum immer die, die nicht verfügbar sind?\n\nWas vertraut ist, kann sich sicher anfühlen. Auch dann, wenn es dir nicht guttut. Anziehung folgt nicht immer dem, was dein Verstand für richtig hält.\n\nZum Mitnehmen: Frag dich: Welches Gefühl aus meinen letzten Begegnungen kenne ich schon von früher? Erkennst du das Muster, kannst du beginnen, anders zu wählen.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWelches Gefühl wiederholt sich bei dir?",
+    "hashtags": [
+      "#beziehungsmuster",
+      "#single",
+      "#dating",
+      "#selbstreflexion",
+      "#oldenburg"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
     "ig": null,
     "fehler": null
   }
