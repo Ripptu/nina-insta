@@ -4565,9 +4565,15 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "neu",
+    "status": "abgelehnt",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "abgelehnt",
+      "gruende": [
+        "LESBAR: Seite 2: Die fett hervorgehobene Zeile 'anfühlen.' (pinker Marker) überlappt sichtbar mit dem Beginn des nächsten Satzes 'Auch dann, wenn es dir nicht guttut.' – Textkollision, auch im Übersichtsbild deutlich erkennbar."
+      ],
+      "am": "2026-12-06T20:24:22.146Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4598,9 +4604,13 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-06T20:24:37.149Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4705,9 +4715,13 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-06T20:24:23.462Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4775,9 +4789,13 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-06T20:24:21.255Z"
+    },
     "ig": null,
     "fehler": null
   }
