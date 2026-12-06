@@ -4787,9 +4787,13 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-06T20:26:37.544Z"
+    },
     "ig": null,
     "fehler": null
   }
