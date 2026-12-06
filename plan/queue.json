@@ -4528,9 +4528,13 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-06T20:24:12.589Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4627,9 +4631,13 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-06T20:24:14.197Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4660,9 +4668,13 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-06T20:23:47.565Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4726,9 +4738,13 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-06T20:24:19.031Z"
+    },
     "ig": null,
     "fehler": null
   },
