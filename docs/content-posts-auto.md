@@ -1472,3 +1472,259 @@ Wofür bist du gerade bereit? Schreib es mir in die Kommentare. 🤍
 
 ---
 
+
+## Karussell 57: Warum bin ich schon so lange Single?
+- Format: Mehrwert
+- Kernthema: 1
+- Angebot: keins
+- Termin: 2026-12-07
+- Stil: Schlicht
+- Buchquelle: fragen-und-antworten
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover | **Warum bin ich schon so lange Single?** |
+| 2 | Textseite | Dafür gibt es nicht die eine Ursache. Und es heißt nicht, dass mit dir etwas nicht stimmt. |
+| 3 | Textseite | Manchmal sind es äußere Umstände. Manchmal schützt dich etwas in dir vor der nächsten Verletzung. |
+| 4 | Textseite | Schau zurück: Wann hast du dich zuletzt verschlossen, obwohl du eigentlich Nähe wolltest? |
+| 5 | Textseite | Wenn du deinen Schutz verstehst, kannst du dich wieder offener und gleichzeitig sicherer einlassen. |
+| 6 | Schlussseite | Speichere dir das und beantworte die Frage von Seite 4 in Ruhe. |
+
+**Caption:**
+Warum bin ich schon so lange Single?
+
+Dafür gibt es nicht die eine Ursache. Und es heißt nicht, dass mit dir etwas nicht stimmt. Manchmal sind es äußere Umstände. Manchmal schützt dich etwas in dir vor der nächsten Verletzung.
+
+Zum Mitnehmen: Schau zurück: Wann hast du dich zuletzt verschlossen, obwohl du eigentlich Nähe wolltest? Wenn du deinen Schutz verstehst, kannst du dich wieder offener und gleichzeitig sicherer einlassen.
+
+Folge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.
+
+Welcher Gedanke dazu kommt dir als Erstes?
+
+**Hashtags:** #beziehungsmuster #single #dating #selbstreflexion #oldenburg
+
+---
+
+## Karussell 58: Warum immer die, die nicht verfügbar sind?
+- Format: Mehrwert
+- Kernthema: 1
+- Angebot: keins
+- Termin: 2026-12-08
+- Stil: Schlicht
+- Buchquelle: fragen-und-antworten
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover | **Warum immer die, die nicht verfügbar sind?** |
+| 2 | Textseite | Was vertraut ist, kann sich sicher anfühlen. Auch dann, wenn es dir nicht guttut. |
+| 3 | Textseite | Anziehung folgt nicht immer dem, was dein Verstand für richtig hält. |
+| 4 | Textseite | Frag dich: Welches Gefühl aus meinen letzten Begegnungen kenne ich schon von früher? |
+| 5 | Textseite | Erkennst du das Muster, kannst du beginnen, anders zu wählen. |
+| 6 | Schlussseite | Schick das jemandem, mit dem du schon oft darüber gesprochen hast. |
+
+**Caption:**
+Warum immer die, die nicht verfügbar sind?
+
+Was vertraut ist, kann sich sicher anfühlen. Auch dann, wenn es dir nicht guttut. Anziehung folgt nicht immer dem, was dein Verstand für richtig hält.
+
+Zum Mitnehmen: Frag dich: Welches Gefühl aus meinen letzten Begegnungen kenne ich schon von früher? Erkennst du das Muster, kannst du beginnen, anders zu wählen.
+
+Folge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.
+
+Welches Gefühl wiederholt sich bei dir?
+
+**Hashtags:** #beziehungsmuster #single #dating #selbstreflexion #oldenburg
+
+---
+
+## Karussell 59: Warum ziehst du dich zurück, wenn es ernst wird?
+- Format: Mehrwert
+- Kernthema: 2
+- Angebot: keins
+- Termin: 2026-12-09
+- Stil: Schlicht
+- Buchquelle: fragen-und-antworten
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover | **Warum ziehst du dich zurück, wenn es ernst wird?** |
+| 2 | Textseite | Nähe kann gleichzeitig schön und beängstigend sein. |
+| 3 | Textseite | War Nähe früher mit Unsicherheit oder Druck verbunden, reagiert dein Nervensystem heute vielleicht mit Abstand. |
+| 4 | Textseite | Achte beim nächsten Rückzug auf deinen Körper: Wo wird es eng? |
+| 5 | Textseite | Sag dann ehrlich: Ich brauche kurz Zeit, ich bin nicht weg. |
+| 6 | Schlussseite | Speichere dir den Satz von Seite 5 für den nächsten Moment. |
+
+**Caption:**
+Warum ziehst du dich zurück, wenn es ernst wird?
+
+Nähe kann gleichzeitig schön und beängstigend sein. War Nähe früher mit Unsicherheit oder Druck verbunden, reagiert dein Nervensystem heute vielleicht mit Abstand.
+
+Zum Mitnehmen: Achte beim nächsten Rückzug auf deinen Körper: Wo wird es eng? Sag dann ehrlich: Ich brauche kurz Zeit, ich bin nicht weg.
+
+Folge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.
+
+Woran merkst du, dass du gerade auf Abstand gehst?
+
+**Hashtags:** #beziehungsmuster #single #dating #selbstreflexion #oldenburg
+
+---
+
+## Karussell 60: Warum verlierst du dich in Beziehungen selbst?
+- Format: Mehrwert
+- Kernthema: 3
+- Angebot: keins
+- Termin: 2026-12-10
+- Stil: Schlicht
+- Buchquelle: fragen-und-antworten
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover | **Warum verlierst du dich in Beziehungen selbst?** |
+| 2 | Textseite | Vielleicht passt du dich stark an und stellst deine Bedürfnisse zurück. |
+| 3 | Textseite | Solche Strategien haben dir einmal Sicherheit gegeben. Meist entstehen sie nicht bewusst. |
+| 4 | Textseite | Frag dich heute einmal: Was brauche ich gerade, ganz unabhängig vom anderen? |
+| 5 | Textseite | Eine tragfähige Beziehung braucht Verbindung und den Kontakt zu dir. |
+| 6 | Schlussseite | Speichere dir die Frage von Seite 4 und stell sie dir morgen wieder. |
+
+**Caption:**
+Warum verlierst du dich in Beziehungen selbst?
+
+Vielleicht passt du dich stark an und stellst deine Bedürfnisse zurück. Solche Strategien haben dir einmal Sicherheit gegeben. Meist entstehen sie nicht bewusst.
+
+Zum Mitnehmen: Frag dich heute einmal: Was brauche ich gerade, ganz unabhängig vom anderen? Eine tragfähige Beziehung braucht Verbindung und den Kontakt zu dir.
+
+Folge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.
+
+Was brauchst du heute?
+
+**Hashtags:** #beziehungsmuster #single #dating #selbstreflexion #oldenburg
+
+---
+
+## Karussell 61: Wie erkennst du dein Beziehungsmuster?
+- Format: Mehrwert
+- Kernthema: 1
+- Angebot: keins
+- Termin: 2026-12-14
+- Stil: Schlicht
+- Buchquelle: fragen-und-antworten
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover | **Wie erkennst du dein Beziehungsmuster?** |
+| 2 | Textseite | Schau darauf, was sich wiederholt: ähnliche Menschen, Gefühle, Konflikte oder Trennungsgründe. |
+| 3 | Textseite | Nimm deine letzten Beziehungen oder Dates und schreib zu jedem das Ende in einem Satz auf. |
+| 4 | Textseite | Wo hast du geklammert, dich angepasst oder zurückgezogen? |
+| 5 | Textseite | Genau dort wird dein Muster am deutlichsten sichtbar. |
+| 6 | Schlussseite | Speichere dir die Übung und nimm dir zehn Minuten dafür. |
+
+**Caption:**
+Wie erkennst du dein Beziehungsmuster?
+
+Schau darauf, was sich wiederholt: ähnliche Menschen, Gefühle, Konflikte oder Trennungsgründe. Nimm deine letzten Beziehungen oder Dates und schreib zu jedem das Ende in einem Satz auf.
+
+Zum Mitnehmen: Wo hast du geklammert, dich angepasst oder zurückgezogen? Genau dort wird dein Muster am deutlichsten sichtbar.
+
+Folge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.
+
+Was wiederholt sich bei dir?
+
+**Hashtags:** #beziehungsmuster #single #dating #selbstreflexion #oldenburg
+
+---
+
+## Karussell 62: Warum kannst du deinen Ex nicht loslassen?
+- Format: Mehrwert
+- Kernthema: 4
+- Angebot: keins
+- Termin: 2026-12-15
+- Stil: Schlicht
+- Buchquelle: fragen-und-antworten
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover | **Warum kannst du deinen Ex nicht loslassen?** |
+| 2 | Textseite | Loslassen lässt sich nicht allein mit dem Verstand beschließen. |
+| 3 | Textseite | Oft hängen an der Beziehung noch Hoffnungen und Bedürfnisse, die nie erfüllt wurden. |
+| 4 | Textseite | Schreib auf: Was vermisse ich wirklich, den Menschen oder ein Gefühl? |
+| 5 | Textseite | Was du ehrlich anschaust, kannst du Schritt für Schritt verabschieden. |
+| 6 | Schlussseite | Speichere dir die Frage für den Abend, an dem du wieder schreiben willst. |
+
+**Caption:**
+Warum kannst du deinen Ex nicht loslassen?
+
+Loslassen lässt sich nicht allein mit dem Verstand beschließen. Oft hängen an der Beziehung noch Hoffnungen und Bedürfnisse, die nie erfüllt wurden.
+
+Zum Mitnehmen: Schreib auf: Was vermisse ich wirklich, den Menschen oder ein Gefühl? Was du ehrlich anschaust, kannst du Schritt für Schritt verabschieden.
+
+Folge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.
+
+Was vermisst du wirklich?
+
+**Hashtags:** #beziehungsmuster #single #dating #selbstreflexion #oldenburg
+
+---
+
+## Karussell 63: Warum klammerst du, obwohl es dir nicht guttut?
+- Format: Mehrwert
+- Kernthema: 2
+- Angebot: keins
+- Termin: 2026-12-16
+- Stil: Schlicht
+- Buchquelle: fragen-und-antworten
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover | **Warum klammerst du, obwohl es dir nicht guttut?** |
+| 2 | Textseite | Klammern ist oft ein Versuch, Sicherheit herzustellen. |
+| 3 | Textseite | Wertet dein System Abstand als Gefahr, wird der Wunsch nach Kontakt besonders stark. |
+| 4 | Textseite | Bevor du schreibst: Atme dreimal lang aus und frag dich, wovor du gerade Angst hast. |
+| 5 | Textseite | Mit innerer Sicherheit darfst du Nähe wünschen, ohne sie erzwingen zu müssen. |
+| 6 | Schlussseite | Speichere dir das für den Moment, in dem du aufs Handy starrst. |
+
+**Caption:**
+Warum klammerst du, obwohl es dir nicht guttut?
+
+Klammern ist oft ein Versuch, Sicherheit herzustellen. Wertet dein System Abstand als Gefahr, wird der Wunsch nach Kontakt besonders stark.
+
+Zum Mitnehmen: Bevor du schreibst: Atme dreimal lang aus und frag dich, wovor du gerade Angst hast. Mit innerer Sicherheit darfst du Nähe wünschen, ohne sie erzwingen zu müssen.
+
+Folge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.
+
+Was hilft dir, wenn Warten schwer wird?
+
+**Hashtags:** #beziehungsmuster #single #dating #selbstreflexion #oldenburg
+
+---
+
+## Karussell 64: Woran erkennst du, ob jemand zu dir passt?
+- Format: Mehrwert
+- Kernthema: 1
+- Angebot: keins
+- Termin: 2026-12-17
+- Stil: Schlicht
+- Buchquelle: fragen-und-antworten
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover | **Woran erkennst du, ob jemand zu dir passt?** |
+| 2 | Textseite | Starke Anziehung allein ist nicht entscheidend. |
+| 3 | Textseite | Kannst du du selbst sein? Werden deine Grenzen respektiert? |
+| 4 | Textseite | Könnt ihr über Bedürfnisse sprechen? Ist der andere erreichbar und verbindlich? |
+| 5 | Textseite | Verlässlichkeit ist oft weniger aufregend als Unsicherheit, aber sehr wertvoll. |
+| 6 | Schlussseite | Speichere dir die Fragen für dein nächstes Date. |
+
+**Caption:**
+Woran erkennst du, ob jemand zu dir passt?
+
+Starke Anziehung allein ist nicht entscheidend. Kannst du du selbst sein? Werden deine Grenzen respektiert?
+
+Zum Mitnehmen: Könnt ihr über Bedürfnisse sprechen? Ist der andere erreichbar und verbindlich? Verlässlichkeit ist oft weniger aufregend als Unsicherheit, aber sehr wertvoll.
+
+Folge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.
+
+Welche Frage ist dir am wichtigsten?
+
+**Hashtags:** #beziehungsmuster #single #dating #selbstreflexion #oldenburg
+
+---

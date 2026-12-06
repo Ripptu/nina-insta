@@ -33,6 +33,8 @@ export async function buildCarouselFotoTypo(eng, post, outDir, { seed = post.nr,
     // „Seiten-Fotos: 2:91, 5:93“ setzt für einzelne Seiten ein bestimmtes Foto an die erste Stelle (auch Fotos mit nur_explizit)
     const fest = post.seitenFotos?.[pg.n] ? CAT.find((x) => x.id === post.seitenFotos[pg.n]) : null
     if (fest) cands.unshift(fest)
+    // „Stil: Schlicht“ (Nina, 6.12.2026): einfacher Hintergrund mit Logo auf jeder Seite, kein Foto
+    if (/^schlicht$/i.test(post.stil || '')) cands.splice(0, cands.length, ...(pg.role === 'cover' ? [] : [null]))
     for (const p of cands) {
       let r = null
       if (pg.role === 'cover') {

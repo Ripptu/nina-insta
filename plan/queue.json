@@ -3271,7 +3271,7 @@
       "#singleleben",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -3280,7 +3280,9 @@
     },
     "ig": null,
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "status_vorher": "geprueft",
+    "grund": "Nina 6.12.2026: Beiträge ohne Mehrwert, ersetzt durch k57–k64"
   },
   {
     "id": "k40",
@@ -3585,7 +3587,7 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -3594,7 +3596,9 @@
     },
     "ig": null,
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "status_vorher": "geprueft",
+    "grund": "Nina 6.12.2026: Beiträge ohne Mehrwert, ersetzt durch k57–k64"
   },
   {
     "id": "k47",
@@ -3623,7 +3627,7 @@
       "#heilung",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -3632,7 +3636,9 @@
     },
     "ig": null,
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "status_vorher": "geprueft",
+    "grund": "Nina 6.12.2026: Beiträge ohne Mehrwert, ersetzt durch k57–k64"
   },
   {
     "id": "k48",
@@ -3661,7 +3667,7 @@
       "#buchtipp",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -3670,7 +3676,9 @@
     },
     "ig": null,
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "status_vorher": "geprueft",
+    "grund": "Nina 6.12.2026: Beiträge ohne Mehrwert, ersetzt durch k57–k64"
   },
   {
     "id": "k49",
@@ -3699,7 +3707,7 @@
       "#selbstfürsorge",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -3708,7 +3716,9 @@
     },
     "ig": null,
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "status_vorher": "geprueft",
+    "grund": "Nina 6.12.2026: Beiträge ohne Mehrwert, ersetzt durch k57–k64"
   },
   {
     "id": "k50",
@@ -3737,7 +3747,7 @@
       "#singleleben",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -3746,7 +3756,9 @@
     },
     "ig": null,
     "fehler": null,
-    "qa_versuche": 0
+    "qa_versuche": 0,
+    "status_vorher": "geprueft",
+    "grund": "Nina 6.12.2026: Beiträge ohne Mehrwert, ersetzt durch k57–k64"
   },
   {
     "id": "s37",
@@ -4486,6 +4498,270 @@
       ],
       "am": "2026-11-24T23:33:31.037Z"
     },
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k57",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 57",
+    "titel": "Warum bin ich schon so lange Single?",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 1,
+    "fruehestens": "2026-12-07",
+    "termin": "2026-12-07",
+    "buchquelle": "fragen-und-antworten",
+    "dateien": [
+      "out/k57/01.jpg",
+      "out/k57/02.jpg",
+      "out/k57/03.jpg",
+      "out/k57/04.jpg",
+      "out/k57/05.jpg",
+      "out/k57/06.jpg"
+    ],
+    "caption": "Warum bin ich schon so lange Single?\n\nDafür gibt es nicht die eine Ursache. Und es heißt nicht, dass mit dir etwas nicht stimmt. Manchmal sind es äußere Umstände. Manchmal schützt dich etwas in dir vor der nächsten Verletzung.\n\nZum Mitnehmen: Schau zurück: Wann hast du dich zuletzt verschlossen, obwohl du eigentlich Nähe wolltest? Wenn du deinen Schutz verstehst, kannst du dich wieder offener und gleichzeitig sicherer einlassen.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWelcher Gedanke dazu kommt dir als Erstes?",
+    "hashtags": [
+      "#beziehungsmuster",
+      "#single",
+      "#dating",
+      "#selbstreflexion",
+      "#oldenburg"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k58",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 58",
+    "titel": "Warum immer die, die nicht verfügbar sind?",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 1,
+    "fruehestens": "2026-12-08",
+    "termin": "2026-12-08",
+    "buchquelle": "fragen-und-antworten",
+    "dateien": [
+      "out/k58/01.jpg",
+      "out/k58/02.jpg",
+      "out/k58/03.jpg",
+      "out/k58/04.jpg",
+      "out/k58/05.jpg",
+      "out/k58/06.jpg"
+    ],
+    "caption": "Warum immer die, die nicht verfügbar sind?\n\nWas vertraut ist, kann sich sicher anfühlen. Auch dann, wenn es dir nicht guttut. Anziehung folgt nicht immer dem, was dein Verstand für richtig hält.\n\nZum Mitnehmen: Frag dich: Welches Gefühl aus meinen letzten Begegnungen kenne ich schon von früher? Erkennst du das Muster, kannst du beginnen, anders zu wählen.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWelches Gefühl wiederholt sich bei dir?",
+    "hashtags": [
+      "#beziehungsmuster",
+      "#single",
+      "#dating",
+      "#selbstreflexion",
+      "#oldenburg"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k59",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 59",
+    "titel": "Warum ziehst du dich zurück, wenn es ernst wird?",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 2,
+    "fruehestens": "2026-12-09",
+    "termin": "2026-12-09",
+    "buchquelle": "fragen-und-antworten",
+    "dateien": [
+      "out/k59/01.jpg",
+      "out/k59/02.jpg",
+      "out/k59/03.jpg",
+      "out/k59/04.jpg",
+      "out/k59/05.jpg",
+      "out/k59/06.jpg"
+    ],
+    "caption": "Warum ziehst du dich zurück, wenn es ernst wird?\n\nNähe kann gleichzeitig schön und beängstigend sein. War Nähe früher mit Unsicherheit oder Druck verbunden, reagiert dein Nervensystem heute vielleicht mit Abstand.\n\nZum Mitnehmen: Achte beim nächsten Rückzug auf deinen Körper: Wo wird es eng? Sag dann ehrlich: Ich brauche kurz Zeit, ich bin nicht weg.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWoran merkst du, dass du gerade auf Abstand gehst?",
+    "hashtags": [
+      "#beziehungsmuster",
+      "#single",
+      "#dating",
+      "#selbstreflexion",
+      "#oldenburg"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k60",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 60",
+    "titel": "Warum verlierst du dich in Beziehungen selbst?",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 3,
+    "fruehestens": "2026-12-10",
+    "termin": "2026-12-10",
+    "buchquelle": "fragen-und-antworten",
+    "dateien": [
+      "out/k60/01.jpg",
+      "out/k60/02.jpg",
+      "out/k60/03.jpg",
+      "out/k60/04.jpg",
+      "out/k60/05.jpg",
+      "out/k60/06.jpg"
+    ],
+    "caption": "Warum verlierst du dich in Beziehungen selbst?\n\nVielleicht passt du dich stark an und stellst deine Bedürfnisse zurück. Solche Strategien haben dir einmal Sicherheit gegeben. Meist entstehen sie nicht bewusst.\n\nZum Mitnehmen: Frag dich heute einmal: Was brauche ich gerade, ganz unabhängig vom anderen? Eine tragfähige Beziehung braucht Verbindung und den Kontakt zu dir.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWas brauchst du heute?",
+    "hashtags": [
+      "#beziehungsmuster",
+      "#single",
+      "#dating",
+      "#selbstreflexion",
+      "#oldenburg"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k61",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 61",
+    "titel": "Wie erkennst du dein Beziehungsmuster?",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 1,
+    "fruehestens": "2026-12-14",
+    "termin": "2026-12-14",
+    "buchquelle": "fragen-und-antworten",
+    "dateien": [
+      "out/k61/01.jpg",
+      "out/k61/02.jpg",
+      "out/k61/03.jpg",
+      "out/k61/04.jpg",
+      "out/k61/05.jpg",
+      "out/k61/06.jpg"
+    ],
+    "caption": "Wie erkennst du dein Beziehungsmuster?\n\nSchau darauf, was sich wiederholt: ähnliche Menschen, Gefühle, Konflikte oder Trennungsgründe. Nimm deine letzten Beziehungen oder Dates und schreib zu jedem das Ende in einem Satz auf.\n\nZum Mitnehmen: Wo hast du geklammert, dich angepasst oder zurückgezogen? Genau dort wird dein Muster am deutlichsten sichtbar.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWas wiederholt sich bei dir?",
+    "hashtags": [
+      "#beziehungsmuster",
+      "#single",
+      "#dating",
+      "#selbstreflexion",
+      "#oldenburg"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k62",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 62",
+    "titel": "Warum kannst du deinen Ex nicht loslassen?",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 4,
+    "fruehestens": "2026-12-15",
+    "termin": "2026-12-15",
+    "buchquelle": "fragen-und-antworten",
+    "dateien": [
+      "out/k62/01.jpg",
+      "out/k62/02.jpg",
+      "out/k62/03.jpg",
+      "out/k62/04.jpg",
+      "out/k62/05.jpg",
+      "out/k62/06.jpg"
+    ],
+    "caption": "Warum kannst du deinen Ex nicht loslassen?\n\nLoslassen lässt sich nicht allein mit dem Verstand beschließen. Oft hängen an der Beziehung noch Hoffnungen und Bedürfnisse, die nie erfüllt wurden.\n\nZum Mitnehmen: Schreib auf: Was vermisse ich wirklich, den Menschen oder ein Gefühl? Was du ehrlich anschaust, kannst du Schritt für Schritt verabschieden.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWas vermisst du wirklich?",
+    "hashtags": [
+      "#beziehungsmuster",
+      "#single",
+      "#dating",
+      "#selbstreflexion",
+      "#oldenburg"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k63",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 63",
+    "titel": "Warum klammerst du, obwohl es dir nicht guttut?",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 2,
+    "fruehestens": "2026-12-16",
+    "termin": "2026-12-16",
+    "buchquelle": "fragen-und-antworten",
+    "dateien": [
+      "out/k63/01.jpg",
+      "out/k63/02.jpg",
+      "out/k63/03.jpg",
+      "out/k63/04.jpg",
+      "out/k63/05.jpg",
+      "out/k63/06.jpg"
+    ],
+    "caption": "Warum klammerst du, obwohl es dir nicht guttut?\n\nKlammern ist oft ein Versuch, Sicherheit herzustellen. Wertet dein System Abstand als Gefahr, wird der Wunsch nach Kontakt besonders stark.\n\nZum Mitnehmen: Bevor du schreibst: Atme dreimal lang aus und frag dich, wovor du gerade Angst hast. Mit innerer Sicherheit darfst du Nähe wünschen, ohne sie erzwingen zu müssen.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWas hilft dir, wenn Warten schwer wird?",
+    "hashtags": [
+      "#beziehungsmuster",
+      "#single",
+      "#dating",
+      "#selbstreflexion",
+      "#oldenburg"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k64",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 64",
+    "titel": "Woran erkennst du, ob jemand zu dir passt?",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 1,
+    "fruehestens": "2026-12-17",
+    "termin": "2026-12-17",
+    "buchquelle": "fragen-und-antworten",
+    "dateien": [
+      "out/k64/01.jpg",
+      "out/k64/02.jpg",
+      "out/k64/03.jpg",
+      "out/k64/04.jpg",
+      "out/k64/05.jpg",
+      "out/k64/06.jpg"
+    ],
+    "caption": "Woran erkennst du, ob jemand zu dir passt?\n\nStarke Anziehung allein ist nicht entscheidend. Kannst du du selbst sein? Werden deine Grenzen respektiert?\n\nZum Mitnehmen: Könnt ihr über Bedürfnisse sprechen? Ist der andere erreichbar und verbindlich? Verlässlichkeit ist oft weniger aufregend als Unsicherheit, aber sehr wertvoll.\n\nFolge @ninahoemmencoaching, wenn du verstehen willst, warum du liebst, wie du liebst.\n\nWelche Frage ist dir am wichtigsten?",
+    "hashtags": [
+      "#beziehungsmuster",
+      "#single",
+      "#dating",
+      "#selbstreflexion",
+      "#oldenburg"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
     "ig": null,
     "fehler": null
   }
