@@ -4105,14 +4105,18 @@
     ],
     "caption": "",
     "hashtags": [],
-    "status": "geprueft",
+    "status": "veroeffentlicht",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
       "gruende": [],
       "am": "2026-12-01T04:47:58.037Z"
     },
-    "ig": null,
+    "ig": {
+      "id": "18156763030555447",
+      "permalink": "https://www.instagram.com/stories/ninahoemmencoaching/4047583161944968344",
+      "am": "2026-12-08T11:32:27.100Z"
+    },
     "fehler": null,
     "qa_versuche": 0
   },
