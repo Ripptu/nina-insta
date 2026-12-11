@@ -4622,15 +4622,23 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "veroeffentlicht",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
       "gruende": [],
       "am": "2026-12-06T20:24:14.197Z"
     },
-    "ig": null,
-    "fehler": null
+    "ig": {
+      "id": "18186672301386872",
+      "permalink": "https://www.instagram.com/p/Dg0viYeGmUE/",
+      "am": "2026-12-11T21:56:20.338Z"
+    },
+    "fehler": null,
+    "fb": {
+      "id": "992738230600465_122151207092778810",
+      "am": "2026-12-11T21:56:31.751Z"
+    }
   },
   {
     "id": "k61",
