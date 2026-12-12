@@ -41,3 +41,10 @@ Ninas Fotos erscheinen nur auf dem Cover, jedes Foto nur einmal (`render/covers.
 - Bei hellen Fotos (Sonne, Himmel) reicht die Abdunklung teils knapp. Pro Foto prüfen.
 - Fotos ohne erkanntes Gesicht (Nr. 2, 33–35, 37–42 der Sheet-Liste) von Hand ansehen, bevor sie als Vollbild-Hintergrund gelten: erkennt YuNet ein abgewandtes Gesicht nicht, schützt die Prüfung nicht.
 - Ausgeschnittene Personen mit weißer Kontur wie im zweiten Raster (Person umrandet) sind noch nicht gebaut.
+
+## Stil „Berg“ (Standard seit 12.12.2026, Ninas Wunsch)
+- Vorbild: Ninas alte Beiträge (z. B. Buchvorstellung März 2026) und ihre Homepage.
+- Cover: Foto oben, darunter runde Fläche („Berg“) in Hellgrau-Grün #d7dfde mit der Überschrift in dunklem Grün. Ohne freies Cover-Foto: Textcover in Hellgrau-Grün mit cremefarbenem Bogen unten und „NINA HÖMMEN · BEZIEHUNGSCOACHING“.
+- Innenseiten: kein Foto. Wechselnd Creme #f9f7f4 und #eef1ee, Schlussseite Hellgrau-Grün. Kurze Salbei-Linie über dem Text, Text vertikal mittig, Blumenzeichnung unten links, Logo unten rechts, Seitenzahl oben rechts.
+- Reels mit `ruhig: true`: erstes Bild Nina (ohne Graffiti-Wand), danach Salbei #6d7965 mit blasser Blumenzeichnung, Akzentfarbe #d7dfde statt Butter.
+- Alter Foto-Typo-Stil nur noch mit `Stil: Fototypo` (oder `STIL=fototypo`).

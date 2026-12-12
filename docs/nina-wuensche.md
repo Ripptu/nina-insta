@@ -16,3 +16,11 @@ Ninas Rückmeldungen. Gelten immer und vor den Zahlen. Der Denk-Lauf liest sie, 
 - Nicht immer dieselben Fotos: je Seite ein eigenes, passendes Foto (Seiten-Fotos).
 - Umgesetzt ab 14.12.: Mo Reel v05, Di k65 Verlustangst, Mi k66 Trigger, Do k67 Ninas Brief an sich selbst, Fr Reel v15 (Hörbuch-Zitat „stark wirken“). Montag wieder Reel-Tag.
 - 8.12.: k57-Schluss „Frage von Seite 4“ hat sie verwirrt. Solche Verweise auf Seitennummern nie wieder.
+
+## 12.12.2026, später am Tag (WhatsApp, 09:56–10:13)
+- **Buch von vorne nach hinten.** Inhalte folgen der Reihenfolge des Buches, ab Kapitel 1 (Seite 11: Beziehungen als Spiegel, Seite 12: alte Wunden, Seite 13: Warum du Single bist …). Nächste Woche geht es dort weiter, wo diese aufhört („Wie sollst du eine Beziehung führen, wenn du Beziehung nie gelernt hast?“, Seite 16).
+- **Nicht überall drauf.** Ninas Foto höchstens auf dem Cover; Innenseiten ohne Foto. Reels mit `ruhig: true`: Nina nur in den ersten etwa 5 Sekunden, danach ruhige Salbei-Fläche.
+- **Keine Neonfarben.** Kein Butter, kein Rosa, keine Graffiti-Wand. Farben wie Homepage und alte „Berg“-Beiträge: Hellgrau-Grün #d7dfde, Creme #f9f7f4, Salbei #6d7965. Neuer Standardstil „Berg“ (render/berg.mjs).
+- **Sprache weich, einfühlsam, wertschätzend** wie bei Inga: das Warum erklären, Menschen dort abholen, wo sie stehen, Raum für eigene Erkenntnis lassen („wenn du magst“, „vielleicht“). Nicht belehrend, nicht pauschalisierend, nicht verurteilend, keine knallharten Aussagen.
+- Bis Montag nichts mehr posten, das den bisherigen Texten ähnelt (am Wochenende ist nichts geplant).
+- Umgesetzt: k65–k67 und v15 zurückgestellt. Neue Woche: Mo k68 Spiegel, Di k69 alte Wunden, Mi k70 Single, Do v05 „Ich will niemanden wirklich“ (ruhig), Fr v16 „Vom Schutz zur Verbindung“ (ruhig). feed.tage diese Woche: Mo–Mi Karussell, Do–Fr Reel.

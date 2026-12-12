@@ -1851,3 +1851,125 @@ Folge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Be
 Was würdest du dir heute in so einem Brief schreiben? 🤍
 
 **Hashtags:** #grenzensetzen #selbstliebe #selbstwert #peoplepleasing #traumasensibel
+
+---
+
+## Karussell 68: Beziehungen als Spiegel
+- Format: Mehrwert
+- Kernthema: 3
+- Angebot: keins
+- Termin: 2026-12-14
+- Buchquelle: buch-kapitel-1-spiegel
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover mit Foto (Nina, Porträt) | **„Warum bringt mich ausgerechnet dieser Mensch so aus der Ruhe?“** |
+| 2 | Textseite | Oft zeigt uns kein Buch so viel wie ein Mensch, der uns sehr nah ist. |
+| 3 | Textseite | Wo es reibt, berührt er etwas in dir, das noch gesehen werden möchte. |
+| 4 | Textseite | Vielleicht eine Stelle, an der du dich klein machst. Oder ein altes Muster, das du lange tragen musstest. |
+| 5 | Textseite | Und gleichzeitig zeigt er dir, wie viel Herz in dir schlägt und wie sehr du wachsen willst. |
+| 6 | Schlussseite | Du musst nichts an dir ändern, nur verstehen. Speichere dir das für den nächsten Moment, in dem es reibt. |
+
+**Caption:**
+„Warum bringt mich ausgerechnet dieser Mensch so aus der Ruhe?“
+
+Vielleicht kennst du das: ein Satz deines Gegenübers, ein Blick, eine Nachricht, die nicht kommt, und in dir zieht sich etwas zusammen. Bei anderen Menschen bleibst du gelassen. Nur bei diesem einen nicht.
+
+Das hat einen Grund. Je näher uns ein Mensch ist, desto eher berührt er die Stellen, die wir selbst noch nicht ganz annehmen können. Nicht, weil er es absichtlich tut, sondern weil Nähe genau dorthin reicht.
+
+Ich sehe Beziehungen deshalb gern als Spiegel. Sie zeigen uns, wo wir uns noch klein machen, wo wir uns selbst ablehnen oder alte Muster tragen. Und sie zeigen uns genauso, wie viel Herz in uns schlägt und wie viel Liebe wir geben können.
+
+Das heißt nicht, dass du alles aushalten musst. Es heißt nur: Die Reibung darf dir etwas erzählen, wenn du magst.
+
+Vielleicht hältst du beim nächsten Mal kurz inne und fragst dich: Was genau hat das gerade in mir berührt? Und was hätte ich in diesem Moment gebraucht?
+
+Es geht nicht darum, alles an dir zu ändern. Es geht darum, dich zu verstehen und anzunehmen. Nicht perfekt. Nicht fertig. Aber echt.
+
+Folge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.
+
+Kennst du so einen Spiegel-Menschen in deinem Leben? Schreib mir gern ein 🤍 in die Kommentare.
+
+**Hashtags:** #beziehungsmuster #selbstreflexion #trigger #selbstannahme #traumasensibel
+
+---
+
+## Karussell 69: Wenn Nähe unruhig macht
+- Format: Mehrwert
+- Kernthema: 2
+- Angebot: keins
+- Termin: 2026-12-15
+- Buchquelle: buch-kapitel-1-alte-wunden
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover mit Foto (Nina, Porträt) | **„Sobald es schön wird, werde ich innerlich unruhig.“** |
+| 2 | Textseite | Das muss nicht an dir oder an deinem Gegenüber liegen. Oft meldet sich eine alte Erfahrung. |
+| 3 | Textseite | Trauma muss nicht laut gewesen sein. Oft waren es leise Momente: nicht gesehen, nicht gehalten. |
+| 4 | Textseite | Daraus kann der Satz entstehen: Ich bin nicht sicher. Er wird besonders laut, wenn Nähe entsteht. |
+| 5 | Textseite | Heilung beginnt nicht mit Selbstkritik. Sie beginnt mit einem Blick, der dich verstehen möchte. |
+| 6 | Schlussseite | Dein Körper darf in deinem Tempo lernen, dass Nähe sicher sein kann. Teile das mit jemandem, der es gerade braucht. |
+
+**Caption:**
+„Sobald es schön wird, werde ich innerlich unruhig.“
+
+Ein ruhiger Abend zu zweit, ein liebes Wort, eine Umarmung. Eigentlich alles, was du dir wünschst. Und trotzdem wird es in dir eng, du wirst rastlos oder möchtest plötzlich Abstand.
+
+Das kann sehr verwirrend sein. Vielleicht fragst du dich sogar, ob mit dir etwas nicht stimmt.
+
+Ich möchte dir eine andere Sicht anbieten. Manchmal ist es nicht der Mangel an Möglichkeiten, der uns in der Liebe zurückhält, sondern die Spuren von Erfahrungen, die unser Nervensystem geprägt haben. Das müssen keine großen, dramatischen Erlebnisse gewesen sein. Oft sind es leise, wiederkehrende Momente: nicht gesehen werden, zu wenig Halt, zu viel allein tragen müssen.
+
+Aus solchen Momenten entstehen innere Sätze wie „Ich bin nicht sicher“, „Ich bin nicht genug“ oder „Ich darf mich nicht zu sehr zeigen“. Sie wirken oft ganz unbemerkt weiter, und am stärksten genau dann, wenn uns jemand nahekommt.
+
+Vielleicht erkennst du dich in dem einen oder anderen wieder:
+🤍 Du wirst unruhig oder angespannt, wenn Nähe entsteht.
+🤍 Du funktionierst, statt zu fühlen.
+🤍 Du sehnst dich nach Verbindung, und etwas in dir weicht trotzdem zurück.
+
+All das sind Hinweise auf einen Teil in dir, der früh gelernt hat, vorsichtig zu sein. Er hat dich lange beschützt. Er muss nicht weg. Er darf gesehen werden.
+
+Du bist nicht falsch, weil du kämpfst. Vielleicht war es lange nicht sicher, dich fallen zu lassen. Heute darf es anders werden: in deinem Tempo und mit Mitgefühl für dich.
+
+Folge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.
+
+Welcher dieser Punkte berührt dich gerade am meisten? Du darfst ihn mir gern in die Kommentare schreiben.
+
+**Hashtags:** #naehe #nervensystem #beziehungsmuster #selbstmitgefuehl #traumasensibel
+
+---
+
+## Karussell 70: Single und kein Fehler
+- Format: Mehrwert
+- Kernthema: 4
+- Angebot: keins
+- Termin: 2026-12-16
+- Buchquelle: buch-kapitel-1-single
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover mit Foto (Nina, Porträt) | **„Vielleicht bin ich einfach nicht für Beziehungen gemacht.“** |
+| 2 | Textseite | Wenn du Single bist, heißt das nicht, dass mit dir etwas nicht stimmt. |
+| 3 | Textseite | Oft hat dein inneres System früh gelernt, vorsichtig zu sein. Und das war klug. |
+| 4 | Textseite | Manche sagen dann: Niemand will mich. Andere sagen: Ich will niemanden wirklich. |
+| 5 | Textseite | Hinter beiden Sätzen lebt dieselbe Sehnsucht nach Verbindung, die sicher ist und nicht wehtut. |
+| 6 | Schlussseite | Dein Schutz verdient Mitgefühl, keine Selbstverurteilung. Speichere dir das für die Tage, an denen du zweifelst. |
+
+**Caption:**
+„Vielleicht bin ich einfach nicht für Beziehungen gemacht.“
+
+Wenn du lange Single bist, schleicht sich dieser Gedanke manchmal ein. Vielleicht an einem Sonntagabend, vielleicht nach einem Date, das sich wieder nicht richtig angefühlt hat.
+
+Ich möchte dir etwas dazu sagen, das ich in meiner Arbeit immer wieder sehe: Es gibt nicht den einen Grund, warum jemand Single ist. Aber es gibt wiederkehrende Muster, und sie sind oft in frühen Bindungserfahrungen entstanden.
+
+Manche Menschen sagen: „Niemand will mich.“ In diesem Satz liegt oft eine tiefe Angst vor Ablehnung. Vielleicht war emotionale Nähe früher kaum spürbar, und es ist das Gefühl entstanden: Mit mir stimmt etwas nicht.
+
+Andere sagen: „Ich will niemanden wirklich.“ Hier wurde Nähe eher als bedrohlich erlebt. Diese Menschen wirken oft unabhängig und klar, und doch lebt tief darunter dieselbe Sehnsucht nach sicherer Verbindung.
+
+Beides sind keine Schwächen. Es sind kluge Strategien, die dein Nervensystem entwickelt hat, um dich zu schützen. Du bist nicht Single, weil etwas mit dir nicht stimmt, sondern weil ein Teil in dir gelernt hat, vorsichtig zu sein. Und das ist okay.
+
+Wenn du magst, frag dich heute ganz ohne Urteil: Welcher der beiden Sätze klingt vertrauter für mich? Und wovor möchte er mich vielleicht schützen?
+
+Folge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.
+
+Welcher Satz ist eher deiner? Schreib ihn mir gern in die Kommentare 🤍
+
+**Hashtags:** #singleleben #bindungsangst #beziehungsmuster #selbstwert #traumasensibel

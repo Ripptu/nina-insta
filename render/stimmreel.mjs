@@ -101,7 +101,7 @@ export async function renderStimmReel(eng, def, outDir) {
   let cur = null
   for (const g of gr) {
     if (!cur) cur = { gr: [g], von: 0 }
-    else if (g.von - cur.von >= BLOCK_ZIEL) { blocks.push(cur); cur = { gr: [g], von: g.von } }
+    else if (g.von - cur.von >= (def.ruhig && !blocks.length ? 5 : BLOCK_ZIEL)) { blocks.push(cur); cur = { gr: [g], von: g.von } }
     else cur.gr.push(g)
   }
   if (cur) blocks.push(cur)
@@ -110,20 +110,35 @@ export async function renderStimmReel(eng, def, outDir) {
   // Fotos: ruhige Porträts mit Gesicht, ohne Buchfotos und Ausgeschlossene
   const pool = CAT.filter((p) => p.kind === 'portrait' && p.faces.length && !p.buch && ![31, 32].includes(p.id))
     .sort((a, b) => a.tier - b.tier || a.id - b.id)
+  // Ruhiger Stil: keine Fotos vor der bunten Graffiti-Wand
+  if (def.ruhig) for (let i = pool.length - 1; i >= 0; i--) if ([1, 4, 6, 7, 15, 43, 59, 63, 67, 68].includes(pool[i].id)) pool.splice(i, 1)
   let fi = (def.nr * 5) % pool.length, ci = def.nr % Math.max(1, clips.length)
   const benutzt = new Set()
   const blank = path.join(sd, 'leer.png')
   const logoPng = await sharp(path.join(HERE, '../assets/logo-creme.png')).resize({ width: 120 }).png().toBuffer()
   await sharp({ create: { width: W, height: PH, channels: 4, background: { r: 0, g: 0, b: 0, alpha: 0 } } }).composite([{ input: logoPng, left: 56, top: 1440 }]).png().toFile(blank)
 
+  // „ruhig: true“ (Nina, 12.12.2026: nicht überall drauf, keine Neonfarben): nur der erste Block zeigt Nina,
+  // danach eine ruhige Salbei-Fläche mit Blumenzeichnung; Akzentfarbe Hellgrau-Grün statt Butter.
+  const ruhig = !!def.ruhig
+  const akzent = ruhig ? '#d7dfde' : undefined
+  const ruhigBg = path.join(sd, 'ruhig.jpg')
+  if (ruhig) {
+    const blume = await sharp(path.join(HERE, '../assets/doodle-creme.png')).resize({ width: 520 }).png().toBuffer()
+    const schleier = await sharp({ create: { width: W, height: PH, channels: 4, background: { r: 109, g: 121, b: 101, alpha: 0.72 } } }).png().toBuffer()
+    await sharp({ create: { width: W, height: PH, channels: 3, background: '#6d7965' } }).composite([{ input: blume, left: W - 600, top: PH - 760 }, { input: schleier }]).jpeg({ quality: 92 }).toFile(ruhigBg)
+  }
   const segs = []
   let n = 0
   for (const [bi, b] of blocks.entries()) {
-    const art = MUSTER[(bi + def.nr) % MUSTER.length]
+    const art = def.ruhig ? 'foto' : MUSTER[(bi + def.nr) % MUSTER.length]
     let gewaehlt = null
     for (let versuch = 0; versuch < 14 && !gewaehlt; versuch++) {
       let bg, box
-      if (art === 'clip' && clips.length && versuch < 6) {
+      if (ruhig && bi > 0) {
+        bg = { foto: ruhigBg, name: 'ruhige Fläche' }
+        box = null
+      } else if (art === 'clip' && clips.length && versuch < 6) {
         const clip = clips[(ci + versuch) % clips.length]
         const frei = Math.max(0, clip.dauer - b.dauer - 0.2)
         const ss = frei > 0 ? (((def.nr * 7 + bi * 13) % 100) / 100) * frei : 0
@@ -131,7 +146,10 @@ export async function renderStimmReel(eng, def, outDir) {
         box = gesichtsBox(clip, ss, b.dauer)
       } else {
         let p
-        do { p = pool[fi % pool.length]; fi++ } while (benutzt.has(p.id) && benutzt.size < pool.length)
+        // „foto: <ID>“ legt das Foto des ersten Blocks fest (z. B. ruhiges Bild statt bunter Wand)
+        const fest = bi === 0 && versuch === 0 && def.foto ? CAT.find((x) => x.id === def.foto && x.faces?.length) : null
+        if (fest) p = fest
+        else do { p = pool[fi % pool.length]; fi++ } while (benutzt.has(p.id) && benutzt.size < pool.length)
         bg = { foto: fotoDatei(p), id: p.id, name: `Foto ${p.id}` }
         box = photoBox(p)
       }
@@ -139,7 +157,7 @@ export async function renderStimmReel(eng, def, outDir) {
       let ok = true
       for (const g of b.gr) {
         const f = path.join(sd, `u${String(++n).padStart(3, '0')}.png`)
-        const r = await textEbene(eng, { text: g.text, hook: false, box, file: f })
+        const r = await textEbene(eng, { text: g.text, hook: false, box, file: f , akzent })
         if (!r.ok) { ok = false; break }
         dateien.push({ g, f })
       }
@@ -158,8 +176,8 @@ export async function renderStimmReel(eng, def, outDir) {
   if (s0.bg.clip) execFileSync(FFMPEG, ['-v', 'error', '-y', '-ss', (s0.bg.ss + 0.8).toFixed(2), '-i', s0.bg.clip, '-frames:v', '1', '-vf', `scale=${W}:${PH}:force_original_aspect_ratio=increase:flags=lanczos,crop=${W}:${PH}`, '-q:v', '2', frame])
   else await sharp(s0.bg.foto).rotate().resize(W, PH, { fit: 'cover' }).jpeg({ quality: 92 }).toFile(frame)
   const hookPng = path.join(sd, 'hook.png')
-  let hr = await textEbene(eng, { text: def.hook, hook: true, box: s0.box, file: hookPng })
-  if (!hr.ok) hr = await textEbene(eng, { text: def.hook, hook: true, box: null, file: hookPng })
+  let hr = await textEbene(eng, { text: def.hook, hook: true, box: s0.box, file: hookPng , akzent })
+  if (!hr.ok) hr = await textEbene(eng, { text: def.hook, hook: true, box: null, file: hookPng , akzent })
   if (!hr.ok) throw new Error(`${def.id}: Hook passt nicht aufs Cover`)
   await sharp(frame).composite([{ input: hookPng }]).jpeg({ quality: 92 }).toFile(coverFile)
   fs.rmSync(frame)
@@ -182,7 +200,8 @@ export async function renderStimmReel(eng, def, outDir) {
   segs.forEach((s) => {
     const dur = s.dauer.toFixed(3)
     if (s.bg.clip) args.push('-stream_loop', '-1', '-ss', s.bg.ss.toFixed(2), '-t', dur, '-i', s.bg.clip)
-    else args.push('-loop', '1', '-t', dur, '-i', s.bg.foto)
+    // Foto als einzelnes Bild: zoompan erzeugt daraus genau `frames` Bilder (mit -loop würde jedes Eingangsbild d Bilder erzeugen und der erste Hintergrund das ganze Video füllen)
+    else args.push('-i', s.bg.foto)
   })
   args.push('-f', 'concat', '-safe', '0', '-i', liste, '-i', audio)
   const ch = []

@@ -75,7 +75,7 @@ export function gesichtsBox(clip, ss, d) {
  * Baut die Textebene (transparentes PNG, 1080x1920) für einen Abschnitt. box = freizuhaltender Bereich oder null.
  * Gibt { ok, band, size } zurück; ok=false, wenn kein Band hoch genug ist.
  */
-export async function textEbene(eng, { text, hook, box, file }) {
+export async function textEbene(eng, { text, hook, box, file, akzent = Y.BUTTER }) {
   const { ctx, meas, pageHtml } = eng._i
   const lo = SAFE.lo, hi = SAFE.hi
   const oben = box ? Math.max(0, box.y0 - 30 - lo) : hi - lo
@@ -90,7 +90,7 @@ export async function textEbene(eng, { text, hook, box, file }) {
   for (const hs of sizes) {
     let html, h
     if (kurz) {
-      html = ss.length > 1 ? `${Y.esc(ss.slice(0, -1).join(' '))} <span style="color:${Y.BUTTER}">${Y.esc(ss[ss.length - 1])}</span>` : Y.esc(text)
+      html = ss.length > 1 ? `${Y.esc(ss.slice(0, -1).join(' '))} <span style="color:${akzent}">${Y.esc(ss[ss.length - 1])}</span>` : Y.esc(text)
       h = await meas(html, 960, 'hd', hs, 'line-height:1.02;letter-spacing:-.04em;color:#fff')
       if (h <= hoehe - 20) { layout = { html, h, hs, tx: null }; break }
     } else {

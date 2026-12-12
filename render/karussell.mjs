@@ -11,6 +11,8 @@ import { createInnen, varianteFuer } from './fotoinnen.mjs'
 /** Standard ist Foto-Typo (Referenz: Instagram-Grid mit Vollbild-Fotos, Christian 29.09.2026). STIL=designer schaltet den Papier-Stil ein. */
 export async function buildCarousel(eng, post, outDir, opts = {}) {
   if (process.env.STIL === 'designer') return buildDesigner(eng, post, outDir, opts)
+  // Seit 12.12.2026 Standard: Stil „Berg“ wie Ninas alte Beiträge (ruhige Farben, Foto nur auf dem Cover). Foto-Typo nur noch mit „Stil: Fototypo“ oder „Stil: Schlicht“.
+  if (!/^(fototypo|schlicht)$/i.test(post.stil || '') && process.env.STIL !== 'fototypo') return (await import('./berg.mjs')).buildBerg(eng, post, outDir, opts)
   return buildCarouselFotoTypo(eng, post, outDir, opts)
 }
 
