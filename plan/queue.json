@@ -4864,9 +4864,15 @@
       "#beziehungsmuster",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "abgelehnt",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "abgelehnt",
+      "gruende": [
+        "ZIELGRUPPE: In der Caption steht „weil ich glaube, dass viele Frauen genau das kennen“. Der Hashtag #starkefrauen verengt die Zielgruppe zusätzlich auf Frauen."
+      ],
+      "am": "2026-12-12T08:42:32.319Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4897,9 +4903,13 @@
       "#nervensystem",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-12T08:42:34.717Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4930,9 +4940,15 @@
       "#selbstmitgefühl",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "abgelehnt",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "abgelehnt",
+      "gruende": [
+        "ZIELGRUPPE: Die Caption-Schlusszeile „Du bist die, die es jetzt sehen und halten kann.“ spricht nur Frauen an. Auch das Szenario „Ein Satz von ihm“ (Seite 1 und Caption) ist auf Frauen in heterosexuellen Beziehungen verengt. Gefordert ist neutrale Ansprache."
+      ],
+      "am": "2026-12-12T08:42:35.695Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4963,9 +4979,15 @@
       "#peoplepleasing",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "abgelehnt",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "abgelehnt",
+      "gruende": [
+        "SPRACHE: Caption: „Deine Wut zeigt dir oft, wo sie liegen: Weil etwas in dir Nein sagt.“ Das ist ein grammatisch unvollständiger Satz mit Doppelpunkt vor einem Nebensatz in Großschreibung. Das ist ein Zeichensetzungs- und Grammatikfehler. Der Rest ist Deutsch, Du-Form und warm."
+      ],
+      "am": "2026-12-12T08:42:35.615Z"
+    },
     "ig": null,
     "fehler": null
   }
