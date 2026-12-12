@@ -4842,42 +4842,6 @@
     }
   },
   {
-    "id": "v15",
-    "typ": "reel",
-    "quelle": "data/stimm-reels.json#v15",
-    "buchquelle": "stimme",
-    "titel": "Die Unsicherheit, die ich verstecken konnte",
-    "angebot": "keins",
-    "kernthema": 3,
-    "serie": null,
-    "fruehestens": "2026-12-18",
-    "termin": "2026-12-18",
-    "dateien": [
-      "out/v15/v15.mp4",
-      "out/v15/v15-cover.jpg"
-    ],
-    "caption": "Ich war Meisterin darin, stark zu wirken. Selbstbewusst, klar, kontrolliert.\n\nUnd niemand ahnte, wie oft ich innerlich gezweifelt habe. Wie laut die Angst war, nicht genug zu sein.\n\nDiese Zeilen stammen aus meinem Buch, im Hörbuch gelesen von meiner Freundin Kati Demiri. Ich habe sie geschrieben, weil ich glaube, dass viele Menschen genau das kennen: nach außen stark, innen voller Fragen.\n\nHeute weiß ich: Diese Stärke war keine Lüge. Sie war ein Schutz. Und hinter ihr lag eine Sehnsucht nach echter Sicherheit.\n\nWenn du dich darin wiederfindest: Dein Schutz verdient Mitgefühl, keine Verurteilung. Du musst nicht mehr perfekt wirken, um gesehen zu werden.\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nKennst du das, stark wirken zu müssen? 🤍",
-    "hashtags": [
-      "#selbstwert",
-      "#schutzmuster",
-      "#beziehungsmuster",
-      "#traumasensibel",
-      "#selbstzweifel"
-    ],
-    "status": "abgelehnt",
-    "geplant": null,
-    "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "COVER: Seite 1 (frame-01) zeigt nur das Satzfragment „Die Unsicherheit,“. Das ist als Hook unvollständig und sagt für sich allein nichts aus. Die Schrift ist zwar groß und fett, der Hook wird aber erst über spätere Frames klar.",
-        "ERFUNDEN: Die Caption nennt „im Hörbuch gelesen von meiner Freundin Kati Demiri“. Diese namentlich genannte Person gehört nicht zu den freigegebenen Angaben, und es ist nicht belegt, dass sie echt ist."
-      ],
-      "am": "2026-12-12T08:44:20.586Z"
-    },
-    "ig": null,
-    "fehler": null
-  },
-  {
     "id": "k65",
     "typ": "karussell",
     "quelle": "docs/content-posts.md#Karussell 65",
@@ -4985,6 +4949,35 @@
       "gruende": [],
       "am": "2026-12-12T08:44:22.230Z"
     },
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "v15",
+    "typ": "reel",
+    "quelle": "data/stimm-reels.json#v15",
+    "buchquelle": "stimme",
+    "titel": "Die Unsicherheit, die ich verstecken konnte",
+    "angebot": "keins",
+    "kernthema": 3,
+    "serie": null,
+    "fruehestens": "2026-12-18",
+    "termin": "2026-12-18",
+    "dateien": [
+      "out/v15/v15.mp4",
+      "out/v15/v15-cover.jpg"
+    ],
+    "caption": "Ich war Meisterin darin, stark zu wirken. Selbstbewusst, klar, kontrolliert.\n\nUnd niemand ahnte, wie oft ich innerlich gezweifelt habe. Wie laut die Angst war, nicht genug zu sein.\n\nDiese Zeilen stammen aus meinem Buch und dem Hörbuch dazu. Ich habe sie geschrieben, weil ich glaube, dass viele Menschen genau das kennen: nach außen stark, innen voller Fragen.\n\nHeute weiß ich: Diese Stärke war keine Lüge. Sie war ein Schutz. Und hinter ihr lag eine Sehnsucht nach echter Sicherheit.\n\nWenn du dich darin wiederfindest: Dein Schutz verdient Mitgefühl, keine Verurteilung. Du musst nicht mehr perfekt wirken, um gesehen zu werden.\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nKennst du das, stark wirken zu müssen? 🤍",
+    "hashtags": [
+      "#selbstwert",
+      "#selbstzweifel",
+      "#schutzmuster",
+      "#beziehungsmuster",
+      "#traumasensibel"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
     "ig": null,
     "fehler": null
   }

@@ -168,7 +168,9 @@ export async function renderStimmReel(eng, def, outDir) {
   const lines = []
   let t = 0
   const add = (f, d) => { if (d > 0.005) { lines.push(`file '${f}'`, `duration ${d.toFixed(3)}`); t += d } }
-  for (const s of segs) for (const { g, f } of s.dateien) { add(blank, g.von - t); add(f, g.bis - g.von) }
+  // hook_im_video (Sekunden): Untertitel, die davor beginnen, zeigen stattdessen den ganzen Hook (statt eines Satzfragments im ersten Bild)
+  const hookBis = Number(def.hook_im_video) || 0
+  for (const s of segs) for (const { g, f } of s.dateien) { add(blank, g.von - t); add(g.von < hookBis ? hookPng : f, g.bis - g.von) }
   add(blank, total - t)
   lines.push(`file '${blank}'`)
   const liste = path.join(sd, 'untertitel.txt')
