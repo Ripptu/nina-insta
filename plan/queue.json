@@ -4864,16 +4864,9 @@
       "#beziehungsmuster",
       "#traumasensibel"
     ],
-    "status": "abgelehnt",
+    "status": "neu",
     "geplant": null,
-    "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "Format: Datei fehlt (out/v15/v15.mp4)",
-        "Format: Datei fehlt (out/v15/v15-cover.jpg)"
-      ],
-      "am": "2026-12-12T08:41:04.258Z"
-    },
+    "qa": null,
     "ig": null,
     "fehler": null
   },
@@ -4904,20 +4897,9 @@
       "#nervensystem",
       "#traumasensibel"
     ],
-    "status": "abgelehnt",
+    "status": "neu",
     "geplant": null,
-    "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "Format: Datei fehlt (out/k65/01.jpg)",
-        "Format: Datei fehlt (out/k65/02.jpg)",
-        "Format: Datei fehlt (out/k65/03.jpg)",
-        "Format: Datei fehlt (out/k65/04.jpg)",
-        "Format: Datei fehlt (out/k65/05.jpg)",
-        "Format: Datei fehlt (out/k65/06.jpg)"
-      ],
-      "am": "2026-12-12T08:41:04.258Z"
-    },
+    "qa": null,
     "ig": null,
     "fehler": null
   },
@@ -4948,20 +4930,9 @@
       "#selbstmitgefühl",
       "#traumasensibel"
     ],
-    "status": "abgelehnt",
+    "status": "neu",
     "geplant": null,
-    "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "Format: Datei fehlt (out/k66/01.jpg)",
-        "Format: Datei fehlt (out/k66/02.jpg)",
-        "Format: Datei fehlt (out/k66/03.jpg)",
-        "Format: Datei fehlt (out/k66/04.jpg)",
-        "Format: Datei fehlt (out/k66/05.jpg)",
-        "Format: Datei fehlt (out/k66/06.jpg)"
-      ],
-      "am": "2026-12-12T08:41:04.258Z"
-    },
+    "qa": null,
     "ig": null,
     "fehler": null
   },
@@ -4992,20 +4963,9 @@
       "#peoplepleasing",
       "#traumasensibel"
     ],
-    "status": "abgelehnt",
+    "status": "neu",
     "geplant": null,
-    "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "Format: Datei fehlt (out/k67/01.jpg)",
-        "Format: Datei fehlt (out/k67/02.jpg)",
-        "Format: Datei fehlt (out/k67/03.jpg)",
-        "Format: Datei fehlt (out/k67/04.jpg)",
-        "Format: Datei fehlt (out/k67/05.jpg)",
-        "Format: Datei fehlt (out/k67/06.jpg)"
-      ],
-      "am": "2026-12-12T08:41:04.258Z"
-    },
+    "qa": null,
     "ig": null,
     "fehler": null
   }
