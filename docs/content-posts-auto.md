@@ -1783,7 +1783,7 @@ Kennst du diesen Alarm? Schreib mir gern ein 🤍 in die Kommentare.
 
 | Seite | Vorlage | Text |
 |---|---|---|
-| 1 | Cover mit Foto (Nina, Porträt) | **„Ein Satz von ihm, und ich fühle mich wieder klein.“** |
+| 1 | Cover mit Foto (Nina, Porträt) | **„Ein Satz, und plötzlich fühle ich mich wieder klein.“** |
 | 2 | Textseite | Ein Blick, ein Wort, ein Tonfall. Und plötzlich ist alles eng, laut, zu viel. |
 | 3 | Textseite | Oft reagiert dann nicht dein erwachsenes Ich, sondern ein jüngerer Teil von dir. |
 | 4 | Textseite | Ein Teil, der damals keine Sprache hatte, keine Wahl, kein Gegenüber. |
@@ -1791,7 +1791,7 @@ Kennst du diesen Alarm? Schreib mir gern ein 🤍 in die Kommentare.
 | 6 | Schlussseite | Speichere dir das und frag dich beim nächsten Mal: Woran erinnert mich dieses Gefühl? |
 
 **Caption:**
-„Ein Satz von ihm, und ich fühle mich wieder klein.“
+„Ein Satz, und plötzlich fühle ich mich wieder klein.“
 
 Eigentlich war es nur eine Bemerkung. Ein genervter Tonfall, ein Blick zur Seite. Und trotzdem zieht sich in dir alles zusammen. Du wirst laut oder ganz still, du willst dich verteidigen oder einfach weg. Hinterher fragst du dich: Warum hat mich das so getroffen?
 
@@ -1804,7 +1804,7 @@ Was genau löst das in mir aus?
 Woran erinnert mich dieses Gefühl?
 Welcher Teil von mir wird hier berührt, und was braucht er?
 
-Du bist nicht dein altes Muster. Du bist die, die es jetzt sehen und halten kann.
+Du bist nicht dein altes Muster. Du kannst es heute sehen und halten.
 
 Folge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.
 
@@ -1842,7 +1842,7 @@ Vielleicht kennst du das auch: Du sagst Ja, obwohl sich in dir alles nach Nein a
 
 Das passiert nicht, weil mit dir etwas nicht stimmt. Wenn du ständig in Sorge bist, nicht genug zu sein, übergehst du vielleicht deine Grenzen, um Nähe zu sichern. Es war einmal ein kluger Schutz.
 
-Heute darfst du es anders machen. Grenzen sind keine Mauern, sie sind Schutzräume. Deine Wut zeigt dir oft, wo sie liegen: Weil etwas in dir Nein sagt.
+Heute darfst du es anders machen. Grenzen sind keine Mauern, sie sind Schutzräume. Oft zeigt dir deine Wut, wo sie liegen, weil etwas in dir Nein sagt.
 
 Zum Mitnehmen: Wenn du das nächste Mal vor einer Entscheidung stehst, atme kurz durch und spür nach: Wie fühlt es sich in meinem Körper an, wenn ich Ja sage? Und wie, wenn ich Nein sage? Dein Körper weiß oft mehr als dein Kopf.
 
