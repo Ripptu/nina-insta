@@ -4987,9 +4987,16 @@
       "#selbstmitgefuehl",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "abgelehnt",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "abgelehnt",
+      "gruende": [
+        "DEKO: Die Seiten 2 bis 6 tragen oben rechts die dekorativen Seitenzahlen „2 / 6“, „3 / 6“, „4 / 6“, „5 / 6“ und „6 / 6“.",
+        "GRENZE: Der Beitrag handelt davon, Nähe zuzulassen. Seite 6: „Dein Körper darf … lernen, dass Nähe sicher sein kann.“ Caption: „dich fallen zu lassen“. Es fehlt der Hinweis, dass Respektlosigkeit, Kontrolle und Gewalt kein Muster sind, das man aushalten muss. Auch das Hilfetelefon 116 016 fehlt."
+      ],
+      "am": "2026-12-12T09:29:52.224Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -5020,9 +5027,15 @@
       "#selbstwert",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "abgelehnt",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "abgelehnt",
+      "gruende": [
+        "DEKO: Seite 2 bis 6 tragen oben rechts eine dekorative Seitennummerierung („2 / 6“, „3 / 6“, „4 / 6“, „5 / 6“, „6 / 6“)."
+      ],
+      "am": "2026-12-12T09:29:51.826Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -5053,9 +5066,16 @@
       "#selbstannahme",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "abgelehnt",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "abgelehnt",
+      "gruende": [
+        "LESBAR: Seite 1: Der große Blumen-Doodle links unten liegt über dem Text „ausgerechnet dieser / Mensch“ und überlappt die Buchstaben, besonders das „M“ von „Mensch“. Das ist eine Kollision von Grafik und Text.",
+        "DEKO: Die Seiten 2 bis 6 tragen oben rechts dekorative Seitennummerierungen „2 / 6“ bis „6 / 6“."
+      ],
+      "am": "2026-12-12T09:29:51.546Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -5082,9 +5102,15 @@
       "#nervensystem",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "abgelehnt",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "abgelehnt",
+      "gruende": [
+        "GRENZE: Die Caption rät dazu, sich auf echte Verbindung einzulassen, Nähe zuzulassen und sich „ein kleines Stück weiter zu öffnen“. Frame 4 sagt: „einlässt, verlierst du dich nicht“. Das betrifft genau die Entscheidung, sich einem Gegenüber zu öffnen. Ein Hinweis, dass Respektlosigkeit, Kontrolle und Gewalt kein Muster sind, das man aushalten muss, fehlt in der Caption und auf den Bildern."
+      ],
+      "am": "2026-12-12T09:29:53.824Z"
+    },
     "ig": null,
     "fehler": null
   },
