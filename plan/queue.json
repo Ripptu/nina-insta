@@ -4864,9 +4864,16 @@
       "#traumasensibel",
       "#selbstzweifel"
     ],
-    "status": "neu",
+    "status": "abgelehnt",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "abgelehnt",
+      "gruende": [
+        "COVER: Seite 1 (frame-01) zeigt nur das Satzfragment „Die Unsicherheit,“. Das ist als Hook unvollständig und sagt für sich allein nichts aus. Die Schrift ist zwar groß und fett, der Hook wird aber erst über spätere Frames klar.",
+        "ERFUNDEN: Die Caption nennt „im Hörbuch gelesen von meiner Freundin Kati Demiri“. Diese namentlich genannte Person gehört nicht zu den freigegebenen Angaben, und es ist nicht belegt, dass sie echt ist."
+      ],
+      "am": "2026-12-12T08:44:20.586Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4934,9 +4941,13 @@
       "#selbstmitgefühl",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-12T08:44:22.707Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -4967,9 +4978,13 @@
       "#peoplepleasing",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-12T08:44:22.230Z"
+    },
     "ig": null,
     "fehler": null
   }
