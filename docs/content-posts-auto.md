@@ -1728,3 +1728,126 @@ Welche Frage ist dir am wichtigsten?
 **Hashtags:** #beziehungsmuster #single #dating #selbstreflexion #oldenburg
 
 ---
+
+---
+
+## Karussell 65: Wenn er nicht antwortet
+- Format: Alltagsszene
+- Kernthema: 2
+- Angebot: keins
+- Termin: 2026-12-15
+- Buchquelle: buch-verlustangst
+- Seiten-Fotos: 2:21, 3:2, 4:44, 5:51, 6:64
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover mit Foto (Nina, Porträt) | **„Er antwortet nicht, und in mir geht der Alarm los.“** |
+| 2 | Textseite | Funkstille fühlt sich dann nicht wie eine Pause an, sondern wie Gefahr. |
+| 3 | Textseite | Das ist keine Schwäche. Dein Nervensystem hat früh gelernt: Liebe ist nicht sicher. |
+| 4 | Textseite | Waren Bezugspersonen unzuverlässig oder emotional abwesend, fühlt sich Nähe lebenswichtig und zugleich zerbrechlich an. |
+| 5 | Textseite | Frag dich sanft: Habe ich gerade Angst, oder bin ich wirklich in Verbindung? |
+| 6 | Schlussseite | Speichere dir diese Frage für den nächsten Moment, in dem der Alarm losgeht. |
+
+**Caption:**
+„Er antwortet nicht, und in mir geht der Alarm los.“
+
+Du schaust aufs Handy. Wieder. Zwei Stunden keine Nachricht, und in deinem Kopf laufen schon alle Szenarien ab. Hat er das Interesse verloren? Habe ich etwas Falsches gesagt? War ich zu viel?
+
+Vielleicht kennst du dieses Gefühl. Und vielleicht schämst du dich ein bisschen dafür.
+
+Das musst du nicht. Verlustangst bedeutet nicht, dass du besonders anhänglich oder schwach bist. Sie zeigt: Die Angst, einen geliebten Menschen zu verlieren, ist so stark, dass sie jede Nähe begleitet.
+
+Der Ursprung liegt oft in frühen Beziehungserfahrungen. Wenn Bezugspersonen unzuverlässig, überfordert oder emotional abwesend waren, hat dein Nervensystem gelernt: Liebe ist nicht sicher. Diese Angst sitzt nicht im Kopf, sondern tief im Körper. Deshalb fühlt sich Funkstille wie Gefahr an, obwohl dein Verstand weiß, dass er vielleicht einfach nur arbeitet.
+
+Und genau hier liegt etwas Hoffnungsvolles: Verlustangst ist veränderbar. Vertrauen wächst nicht durch Kontrolle, sondern durch Sicherheit in dir.
+
+Zum Mitnehmen: Wenn der Alarm das nächste Mal losgeht, halte kurz inne und frag dich sanft: „Habe ich gerade Angst, oder bin ich wirklich in Verbindung?“ Und vielleicht auch: „Ist das wirklich meins, oder spürt hier ein jüngerer Teil von mir eine alte Unsicherheit?“
+
+Du darfst dich trösten, beruhigen, halten. Dort beginnt echte Verbindung.
+
+Folge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.
+
+Kennst du diesen Alarm? Schreib mir gern ein 🤍 in die Kommentare.
+
+**Hashtags:** #verlustangst #bindungsangst #beziehungsmuster #nervensystem #traumasensibel
+
+---
+
+## Karussell 66: Plötzlich wieder klein
+- Format: Alltagsszene
+- Kernthema: 2
+- Angebot: keins
+- Termin: 2026-12-16
+- Buchquelle: buch-trigger
+- Seiten-Fotos: 2:15, 3:1, 4:23, 5:68, 6:31
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover mit Foto (Nina, Porträt) | **„Ein Satz von ihm, und ich fühle mich wieder klein.“** |
+| 2 | Textseite | Ein Blick, ein Wort, ein Tonfall. Und plötzlich ist alles eng, laut, zu viel. |
+| 3 | Textseite | Oft reagiert dann nicht dein erwachsenes Ich, sondern ein jüngerer Teil von dir. |
+| 4 | Textseite | Ein Teil, der damals keine Sprache hatte, keine Wahl, kein Gegenüber. |
+| 5 | Textseite | Ein Trigger ist kein Angriff. Er zeigt dir, wo etwas noch gehalten werden möchte. |
+| 6 | Schlussseite | Speichere dir das und frag dich beim nächsten Mal: Woran erinnert mich dieses Gefühl? |
+
+**Caption:**
+„Ein Satz von ihm, und ich fühle mich wieder klein.“
+
+Eigentlich war es nur eine Bemerkung. Ein genervter Tonfall, ein Blick zur Seite. Und trotzdem zieht sich in dir alles zusammen. Du wirst laut oder ganz still, du willst dich verteidigen oder einfach weg. Hinterher fragst du dich: Warum hat mich das so getroffen?
+
+Weil in solchen Momenten oft nicht dein erwachsenes Ich reagiert, sondern ein jüngerer Anteil von dir. Ein Teil, der damals keine Sprache hatte, keine Wahl, kein Gegenüber. Der Satz von heute berührt eine alte Wunde, und dein Körper reagiert, bevor dein Kopf überhaupt verstanden hat, was passiert.
+
+Trigger sind keine Schwäche. Sie sind Botschaften deines Inneren. Hinweise auf etwas, das einst wehgetan hat und heute noch darauf wartet, gesehen, gefühlt und gehalten zu werden. Ein Trigger ist kein Rückschritt. Er zeigt, dass in dir etwas in Bewegung kommt.
+
+Zum Mitnehmen: Wenn es das nächste Mal eng wird, lege eine Hand auf dein Herz, atme langsam und frag dich:
+Was genau löst das in mir aus?
+Woran erinnert mich dieses Gefühl?
+Welcher Teil von mir wird hier berührt, und was braucht er?
+
+Du bist nicht dein altes Muster. Du bist die, die es jetzt sehen und halten kann.
+
+Folge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.
+
+Welcher Satz bringt dich in Sekunden aus deiner Mitte?
+
+**Hashtags:** #trigger #innereskind #beziehungsmuster #selbstmitgefühl #traumasensibel
+
+---
+
+## Karussell 67: Der Brief an mich
+- Format: Persönlich
+- Kernthema: 3
+- Angebot: keins
+- Termin: 2026-12-17
+- Buchquelle: buch-grenzen
+- Seiten-Fotos: 2:48, 3:18, 4:27, 5:46, 6:86
+
+| Seite | Vorlage | Text |
+|---|---|---|
+| 1 | Cover mit Foto (Nina, Porträt) | **Eines Tages habe ich mich bei mir selbst entschuldigt.** |
+| 2 | Textseite | Dafür, dass ich so oft über meine Grenzen gegangen bin, nur um gemocht zu werden. |
+| 3 | Textseite | Ich schrieb: „Es tut mir leid, dass ich dich so lange nicht gehört habe.“ |
+| 4 | Textseite | Es war einer der heilsamsten Briefe meines Lebens. |
+| 5 | Textseite | Grenzen sind keine Mauern. Sie sind Schutzräume. |
+| 6 | Schlussseite | Speichere dir das. Und schreib mir gern: Was würdest du dir heute sagen? |
+
+**Caption:**
+Eines Tages habe ich mich bei mir selbst entschuldigt.
+
+Ich habe mir einen Brief geschrieben. Darin habe ich mich dafür entschuldigt, dass ich so oft über meine Grenzen gegangen bin, nur um gemocht zu werden. Ich schrieb: „Es tut mir leid, dass ich dich so lange nicht gehört habe.“
+
+Es war einer der heilsamsten Briefe meines Lebens.
+
+Vielleicht kennst du das auch: Du sagst Ja, obwohl sich in dir alles nach Nein anfühlt. Du stellst deine Bedürfnisse zurück, um keinen Konflikt zu riskieren und nicht „zu viel“ zu sein. Und irgendwann merkst du, dass du dich selbst kaum noch spürst.
+
+Das passiert nicht, weil mit dir etwas nicht stimmt. Wenn du ständig in Sorge bist, nicht genug zu sein, übergehst du vielleicht deine Grenzen, um Nähe zu sichern. Es war einmal ein kluger Schutz.
+
+Heute darfst du es anders machen. Grenzen sind keine Mauern, sie sind Schutzräume. Deine Wut zeigt dir oft, wo sie liegen: Weil etwas in dir Nein sagt.
+
+Zum Mitnehmen: Wenn du das nächste Mal vor einer Entscheidung stehst, atme kurz durch und spür nach: Wie fühlt es sich in meinem Körper an, wenn ich Ja sage? Und wie, wenn ich Nein sage? Dein Körper weiß oft mehr als dein Kopf.
+
+Folge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.
+
+Was würdest du dir heute in so einem Brief schreiben? 🤍
+
+**Hashtags:** #grenzensetzen #selbstliebe #selbstwert #peoplepleasing #traumasensibel

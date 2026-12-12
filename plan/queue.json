@@ -2513,7 +2513,7 @@
     "angebot": "keins",
     "kernthema": 2,
     "serie": null,
-    "fruehestens": "2027-01-01",
+    "fruehestens": "2026-12-14",
     "dateien": [
       "out/v05/v05.mp4",
       "out/v05/v05-cover.jpg"
@@ -2535,7 +2535,7 @@
     },
     "ig": null,
     "fehler": null,
-    "termin": null,
+    "termin": "2026-12-14",
     "buchquelle": "stimme"
   },
   {
@@ -4667,7 +4667,7 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -4675,7 +4675,9 @@
       "am": "2026-12-06T20:23:47.565Z"
     },
     "ig": null,
-    "fehler": null
+    "fehler": null,
+    "status_vorher": "geprueft",
+    "grund": "Nina 12.12.2026: Fragen-Karussells zu stumpf, ersetzt durch k65–k67 und Reels"
   },
   {
     "id": "k62",
@@ -4704,7 +4706,7 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -4712,7 +4714,9 @@
       "am": "2026-12-06T20:24:23.462Z"
     },
     "ig": null,
-    "fehler": null
+    "fehler": null,
+    "status_vorher": "geprueft",
+    "grund": "Nina 12.12.2026: Fragen-Karussells zu stumpf, ersetzt durch k65–k67 und Reels"
   },
   {
     "id": "k63",
@@ -4741,7 +4745,7 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -4749,7 +4753,9 @@
       "am": "2026-12-06T20:24:19.031Z"
     },
     "ig": null,
-    "fehler": null
+    "fehler": null,
+    "status_vorher": "geprueft",
+    "grund": "Nina 12.12.2026: Fragen-Karussells zu stumpf, ersetzt durch k65–k67 und Reels"
   },
   {
     "id": "k64",
@@ -4778,7 +4784,7 @@
       "#selbstreflexion",
       "#oldenburg"
     ],
-    "status": "geprueft",
+    "status": "zurueckgestellt",
     "geplant": null,
     "qa": {
       "verdikt": "ok",
@@ -4786,7 +4792,9 @@
       "am": "2026-12-06T20:24:21.255Z"
     },
     "ig": null,
-    "fehler": null
+    "fehler": null,
+    "status_vorher": "geprueft",
+    "grund": "Nina 12.12.2026: Fragen-Karussells zu stumpf, ersetzt durch k65–k67 und Reels"
   },
   {
     "id": "k58",
@@ -4832,5 +4840,133 @@
       "id": "992738230600465_122150733866778810",
       "am": "2026-12-08T21:56:40.377Z"
     }
+  },
+  {
+    "id": "v15",
+    "typ": "reel",
+    "quelle": "data/stimm-reels.json#v15",
+    "buchquelle": "stimme",
+    "titel": "Die Unsicherheit, die ich verstecken konnte",
+    "angebot": "keins",
+    "kernthema": 3,
+    "serie": null,
+    "fruehestens": "2026-12-18",
+    "termin": "2026-12-18",
+    "dateien": [
+      "out/v15/v15.mp4",
+      "out/v15/v15-cover.jpg"
+    ],
+    "caption": "Ich war Meisterin darin, stark zu wirken. Selbstbewusst, klar, kontrolliert.\n\nUnd niemand ahnte, wie oft ich innerlich gezweifelt habe. Wie laut die Angst war, nicht genug zu sein.\n\nDiese Zeilen stammen aus meinem Buch, im Hörbuch gelesen von meiner Freundin Kati Demiri. Ich habe sie geschrieben, weil ich glaube, dass viele Frauen genau das kennen: nach außen stark, innen voller Fragen.\n\nHeute weiß ich: Diese Stärke war keine Lüge. Sie war ein Schutz. Und hinter ihr lag eine Sehnsucht nach echter Sicherheit.\n\nWenn du dich darin wiederfindest: Dein Schutz verdient Mitgefühl, keine Verurteilung. Du musst nicht mehr perfekt wirken, um gesehen zu werden.\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nKennst du das, stark wirken zu müssen? 🤍",
+    "hashtags": [
+      "#selbstwert",
+      "#starkefrauen",
+      "#schutzmuster",
+      "#beziehungsmuster",
+      "#traumasensibel"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k65",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 65",
+    "titel": "Wenn er nicht antwortet",
+    "format": "Alltagsszene",
+    "angebot": "keins",
+    "kernthema": 2,
+    "fruehestens": "2026-12-15",
+    "termin": "2026-12-15",
+    "buchquelle": "buch-verlustangst",
+    "dateien": [
+      "out/k65/01.jpg",
+      "out/k65/02.jpg",
+      "out/k65/03.jpg",
+      "out/k65/04.jpg",
+      "out/k65/05.jpg",
+      "out/k65/06.jpg"
+    ],
+    "caption": "„Er antwortet nicht, und in mir geht der Alarm los.“\n\nDu schaust aufs Handy. Wieder. Zwei Stunden keine Nachricht, und in deinem Kopf laufen schon alle Szenarien ab. Hat er das Interesse verloren? Habe ich etwas Falsches gesagt? War ich zu viel?\n\nVielleicht kennst du dieses Gefühl. Und vielleicht schämst du dich ein bisschen dafür.\n\nDas musst du nicht. Verlustangst bedeutet nicht, dass du besonders anhänglich oder schwach bist. Sie zeigt: Die Angst, einen geliebten Menschen zu verlieren, ist so stark, dass sie jede Nähe begleitet.\n\nDer Ursprung liegt oft in frühen Beziehungserfahrungen. Wenn Bezugspersonen unzuverlässig, überfordert oder emotional abwesend waren, hat dein Nervensystem gelernt: Liebe ist nicht sicher. Diese Angst sitzt nicht im Kopf, sondern tief im Körper. Deshalb fühlt sich Funkstille wie Gefahr an, obwohl dein Verstand weiß, dass er vielleicht einfach nur arbeitet.\n\nUnd genau hier liegt etwas Hoffnungsvolles: Verlustangst ist veränderbar. Vertrauen wächst nicht durch Kontrolle, sondern durch Sicherheit in dir.\n\nZum Mitnehmen: Wenn der Alarm das nächste Mal losgeht, halte kurz inne und frag dich sanft: „Habe ich gerade Angst, oder bin ich wirklich in Verbindung?“ Und vielleicht auch: „Ist das wirklich meins, oder spürt hier ein jüngerer Teil von mir eine alte Unsicherheit?“\n\nDu darfst dich trösten, beruhigen, halten. Dort beginnt echte Verbindung.\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nKennst du diesen Alarm? Schreib mir gern ein 🤍 in die Kommentare.",
+    "hashtags": [
+      "#verlustangst",
+      "#bindungsangst",
+      "#beziehungsmuster",
+      "#nervensystem",
+      "#traumasensibel"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k66",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 66",
+    "titel": "Plötzlich wieder klein",
+    "format": "Alltagsszene",
+    "angebot": "keins",
+    "kernthema": 2,
+    "fruehestens": "2026-12-16",
+    "termin": "2026-12-16",
+    "buchquelle": "buch-trigger",
+    "dateien": [
+      "out/k66/01.jpg",
+      "out/k66/02.jpg",
+      "out/k66/03.jpg",
+      "out/k66/04.jpg",
+      "out/k66/05.jpg",
+      "out/k66/06.jpg"
+    ],
+    "caption": "„Ein Satz von ihm, und ich fühle mich wieder klein.“\n\nEigentlich war es nur eine Bemerkung. Ein genervter Tonfall, ein Blick zur Seite. Und trotzdem zieht sich in dir alles zusammen. Du wirst laut oder ganz still, du willst dich verteidigen oder einfach weg. Hinterher fragst du dich: Warum hat mich das so getroffen?\n\nWeil in solchen Momenten oft nicht dein erwachsenes Ich reagiert, sondern ein jüngerer Anteil von dir. Ein Teil, der damals keine Sprache hatte, keine Wahl, kein Gegenüber. Der Satz von heute berührt eine alte Wunde, und dein Körper reagiert, bevor dein Kopf überhaupt verstanden hat, was passiert.\n\nTrigger sind keine Schwäche. Sie sind Botschaften deines Inneren. Hinweise auf etwas, das einst wehgetan hat und heute noch darauf wartet, gesehen, gefühlt und gehalten zu werden. Ein Trigger ist kein Rückschritt. Er zeigt, dass in dir etwas in Bewegung kommt.\n\nZum Mitnehmen: Wenn es das nächste Mal eng wird, lege eine Hand auf dein Herz, atme langsam und frag dich:\nWas genau löst das in mir aus?\nWoran erinnert mich dieses Gefühl?\nWelcher Teil von mir wird hier berührt, und was braucht er?\n\nDu bist nicht dein altes Muster. Du bist die, die es jetzt sehen und halten kann.\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nWelcher Satz bringt dich in Sekunden aus deiner Mitte?",
+    "hashtags": [
+      "#trigger",
+      "#innereskind",
+      "#beziehungsmuster",
+      "#selbstmitgefühl",
+      "#traumasensibel"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k67",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 67",
+    "titel": "Der Brief an mich",
+    "format": "Persönlich",
+    "angebot": "keins",
+    "kernthema": 3,
+    "fruehestens": "2026-12-17",
+    "termin": "2026-12-17",
+    "buchquelle": "buch-grenzen",
+    "dateien": [
+      "out/k67/01.jpg",
+      "out/k67/02.jpg",
+      "out/k67/03.jpg",
+      "out/k67/04.jpg",
+      "out/k67/05.jpg",
+      "out/k67/06.jpg"
+    ],
+    "caption": "Eines Tages habe ich mich bei mir selbst entschuldigt.\n\nIch habe mir einen Brief geschrieben. Darin habe ich mich dafür entschuldigt, dass ich so oft über meine Grenzen gegangen bin, nur um gemocht zu werden. Ich schrieb: „Es tut mir leid, dass ich dich so lange nicht gehört habe.“\n\nEs war einer der heilsamsten Briefe meines Lebens.\n\nVielleicht kennst du das auch: Du sagst Ja, obwohl sich in dir alles nach Nein anfühlt. Du stellst deine Bedürfnisse zurück, um keinen Konflikt zu riskieren und nicht „zu viel“ zu sein. Und irgendwann merkst du, dass du dich selbst kaum noch spürst.\n\nDas passiert nicht, weil mit dir etwas nicht stimmt. Wenn du ständig in Sorge bist, nicht genug zu sein, übergehst du vielleicht deine Grenzen, um Nähe zu sichern. Es war einmal ein kluger Schutz.\n\nHeute darfst du es anders machen. Grenzen sind keine Mauern, sie sind Schutzräume. Deine Wut zeigt dir oft, wo sie liegen: Weil etwas in dir Nein sagt.\n\nZum Mitnehmen: Wenn du das nächste Mal vor einer Entscheidung stehst, atme kurz durch und spür nach: Wie fühlt es sich in meinem Körper an, wenn ich Ja sage? Und wie, wenn ich Nein sage? Dein Körper weiß oft mehr als dein Kopf.\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nWas würdest du dir heute in so einem Brief schreiben? 🤍",
+    "hashtags": [
+      "#grenzensetzen",
+      "#selbstliebe",
+      "#selbstwert",
+      "#peoplepleasing",
+      "#traumasensibel"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
   }
 ]
