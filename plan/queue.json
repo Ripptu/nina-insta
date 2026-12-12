@@ -4961,80 +4961,34 @@
     "grund": "Nina 12.12.2026 (später): Buch von vorne nach hinten, ruhiger Stil, weniger Fotos; ersetzt durch k68–k70, v05, v16"
   },
   {
-    "id": "k69",
-    "typ": "karussell",
-    "quelle": "docs/content-posts.md#Karussell 69",
-    "titel": "Wenn Nähe unruhig macht",
-    "format": "Mehrwert",
+    "id": "v05",
+    "typ": "reel",
+    "quelle": "data/stimm-reels.json#v05",
+    "buchquelle": "stimme",
+    "titel": "Ich will niemanden wirklich",
     "angebot": "keins",
     "kernthema": 2,
-    "fruehestens": "2026-12-15",
-    "termin": "2026-12-15",
-    "buchquelle": "buch-kapitel-1-alte-wunden",
+    "serie": null,
+    "fruehestens": "2026-12-17",
+    "termin": "2026-12-17",
     "dateien": [
-      "out/k69/01.jpg",
-      "out/k69/02.jpg",
-      "out/k69/03.jpg",
-      "out/k69/04.jpg",
-      "out/k69/05.jpg",
-      "out/k69/06.jpg"
+      "out/v05/v05.mp4",
+      "out/v05/v05-cover.jpg"
     ],
-    "caption": "„Sobald es schön wird, werde ich innerlich unruhig.“\n\nEin ruhiger Abend zu zweit, ein liebes Wort, eine Umarmung. Eigentlich alles, was du dir wünschst. Und trotzdem wird es in dir eng, du wirst rastlos oder möchtest plötzlich Abstand.\n\nDas kann sehr verwirrend sein. Vielleicht fragst du dich sogar, ob mit dir etwas nicht stimmt.\n\nIch möchte dir eine andere Sicht anbieten. Manchmal ist es nicht der Mangel an Möglichkeiten, der uns in der Liebe zurückhält, sondern die Spuren von Erfahrungen, die unser Nervensystem geprägt haben. Das müssen keine großen, dramatischen Erlebnisse gewesen sein. Oft sind es leise, wiederkehrende Momente: nicht gesehen werden, zu wenig Halt, zu viel allein tragen müssen.\n\nAus solchen Momenten entstehen innere Sätze wie „Ich bin nicht sicher“, „Ich bin nicht genug“ oder „Ich darf mich nicht zu sehr zeigen“. Sie wirken oft ganz unbemerkt weiter, und am stärksten genau dann, wenn uns jemand nahekommt.\n\nVielleicht erkennst du dich in dem einen oder anderen wieder:\n🤍 Du wirst unruhig oder angespannt, wenn Nähe entsteht.\n🤍 Du funktionierst, statt zu fühlen.\n🤍 Du sehnst dich nach Verbindung, und etwas in dir weicht trotzdem zurück.\n\nAll das sind Hinweise auf einen Teil in dir, der früh gelernt hat, vorsichtig zu sein. Er hat dich lange beschützt. Er muss nicht weg. Er darf gesehen werden.\n\nDu bist nicht falsch, weil du kämpfst. Vielleicht war es lange nicht sicher, dich fallen zu lassen. Heute darf es anders werden: in deinem Tempo und mit Mitgefühl für dich.\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nWelcher dieser Punkte berührt dich gerade am meisten? Du darfst ihn mir gern in die Kommentare schreiben.",
+    "caption": "„Ich will niemanden wirklich.“ Hinter diesem Satz steckt oft ein anderer Schutzmechanismus.\n\nNähe wurde irgendwann als bedrohlich erlebt. Menschen mit diesem Muster wirken oft unabhängig, kontrolliert oder emotional distanziert. Doch tief darunter lebt dieselbe Sehnsucht: nach sicherer Verbindung, ohne Überforderung oder Schmerz.\n\nWeder „Niemand will mich“ noch „Ich will niemanden“ ist eine Schwäche. Beides sind kluge, lebenswichtige Strategien, die dein Nervensystem entwickelt hat, um dich zu schützen. Sie verdienen Mitgefühl, keine Selbstverurteilung.\n\nFolge @ninahoemmencoaching, wenn du deinen Schutz besser verstehen willst.\n\nWelcher der beiden Sätze klingt eher nach dir? 💬",
     "hashtags": [
-      "#naehe",
-      "#nervensystem",
-      "#beziehungsmuster",
-      "#selbstmitgefuehl",
-      "#traumasensibel"
-    ],
-    "status": "abgelehnt",
-    "geplant": null,
-    "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "DEKO: Die Seiten 2 bis 6 tragen oben rechts die dekorativen Seitenzahlen „2 / 6“, „3 / 6“, „4 / 6“, „5 / 6“ und „6 / 6“.",
-        "GRENZE: Der Beitrag handelt davon, Nähe zuzulassen. Seite 6: „Dein Körper darf … lernen, dass Nähe sicher sein kann.“ Caption: „dich fallen zu lassen“. Es fehlt der Hinweis, dass Respektlosigkeit, Kontrolle und Gewalt kein Muster sind, das man aushalten muss. Auch das Hilfetelefon 116 016 fehlt."
-      ],
-      "am": "2026-12-12T09:29:52.224Z"
-    },
-    "ig": null,
-    "fehler": null
-  },
-  {
-    "id": "k70",
-    "typ": "karussell",
-    "quelle": "docs/content-posts.md#Karussell 70",
-    "titel": "Single und kein Fehler",
-    "format": "Mehrwert",
-    "angebot": "keins",
-    "kernthema": 4,
-    "fruehestens": "2026-12-16",
-    "termin": "2026-12-16",
-    "buchquelle": "buch-kapitel-1-single",
-    "dateien": [
-      "out/k70/01.jpg",
-      "out/k70/02.jpg",
-      "out/k70/03.jpg",
-      "out/k70/04.jpg",
-      "out/k70/05.jpg",
-      "out/k70/06.jpg"
-    ],
-    "caption": "„Vielleicht bin ich einfach nicht für Beziehungen gemacht.“\n\nWenn du lange Single bist, schleicht sich dieser Gedanke manchmal ein. Vielleicht an einem Sonntagabend, vielleicht nach einem Date, das sich wieder nicht richtig angefühlt hat.\n\nIch möchte dir etwas dazu sagen, das ich in meiner Arbeit immer wieder sehe: Es gibt nicht den einen Grund, warum jemand Single ist. Aber es gibt wiederkehrende Muster, und sie sind oft in frühen Bindungserfahrungen entstanden.\n\nManche Menschen sagen: „Niemand will mich.“ In diesem Satz liegt oft eine tiefe Angst vor Ablehnung. Vielleicht war emotionale Nähe früher kaum spürbar, und es ist das Gefühl entstanden: Mit mir stimmt etwas nicht.\n\nAndere sagen: „Ich will niemanden wirklich.“ Hier wurde Nähe eher als bedrohlich erlebt. Diese Menschen wirken oft unabhängig und klar, und doch lebt tief darunter dieselbe Sehnsucht nach sicherer Verbindung.\n\nBeides sind keine Schwächen. Es sind kluge Strategien, die dein Nervensystem entwickelt hat, um dich zu schützen. Du bist nicht Single, weil etwas mit dir nicht stimmt, sondern weil ein Teil in dir gelernt hat, vorsichtig zu sein. Und das ist okay.\n\nWenn du magst, frag dich heute ganz ohne Urteil: Welcher der beiden Sätze klingt vertrauter für mich? Und wovor möchte er mich vielleicht schützen?\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nWelcher Satz ist eher deiner? Schreib ihn mir gern in die Kommentare 🤍",
-    "hashtags": [
+      "#nähe",
+      "#schutzmuster",
       "#singleleben",
-      "#bindungsangst",
-      "#beziehungsmuster",
-      "#selbstwert",
+      "#nervensystem",
       "#traumasensibel"
     ],
-    "status": "abgelehnt",
+    "status": "geprueft",
     "geplant": null,
     "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "DEKO: Seite 2 bis 6 tragen oben rechts eine dekorative Seitennummerierung („2 / 6“, „3 / 6“, „4 / 6“, „5 / 6“, „6 / 6“)."
-      ],
-      "am": "2026-12-12T09:29:51.826Z"
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-12T09:29:56.765Z"
     },
     "ig": null,
     "fehler": null
@@ -5066,16 +5020,75 @@
       "#selbstannahme",
       "#traumasensibel"
     ],
-    "status": "abgelehnt",
+    "status": "neu",
     "geplant": null,
-    "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "LESBAR: Seite 1: Der große Blumen-Doodle links unten liegt über dem Text „ausgerechnet dieser / Mensch“ und überlappt die Buchstaben, besonders das „M“ von „Mensch“. Das ist eine Kollision von Grafik und Text.",
-        "DEKO: Die Seiten 2 bis 6 tragen oben rechts dekorative Seitennummerierungen „2 / 6“ bis „6 / 6“."
-      ],
-      "am": "2026-12-12T09:29:51.546Z"
-    },
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k69",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 69",
+    "titel": "Wenn Nähe unruhig macht",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 2,
+    "fruehestens": "2026-12-15",
+    "termin": "2026-12-15",
+    "buchquelle": "buch-kapitel-1-alte-wunden",
+    "dateien": [
+      "out/k69/01.jpg",
+      "out/k69/02.jpg",
+      "out/k69/03.jpg",
+      "out/k69/04.jpg",
+      "out/k69/05.jpg",
+      "out/k69/06.jpg"
+    ],
+    "caption": "„Sobald es schön wird, werde ich innerlich unruhig.“\n\nEin ruhiger Abend zu zweit, ein liebes Wort, eine Umarmung. Eigentlich alles, was du dir wünschst. Und trotzdem wird es in dir eng, du wirst rastlos oder möchtest plötzlich Abstand.\n\nDas kann sehr verwirrend sein. Vielleicht fragst du dich sogar, ob mit dir etwas nicht stimmt.\n\nIch möchte dir eine andere Sicht anbieten. Manchmal ist es nicht der Mangel an Möglichkeiten, der uns in der Liebe zurückhält, sondern die Spuren von Erfahrungen, die unser Nervensystem geprägt haben. Das müssen keine großen, dramatischen Erlebnisse gewesen sein. Oft sind es leise, wiederkehrende Momente: nicht gesehen werden, zu wenig Halt, zu viel allein tragen müssen.\n\nAus solchen Momenten entstehen innere Sätze wie „Ich bin nicht sicher“, „Ich bin nicht genug“ oder „Ich darf mich nicht zu sehr zeigen“. Sie wirken oft ganz unbemerkt weiter, und am stärksten genau dann, wenn uns jemand nahekommt.\n\nVielleicht erkennst du dich in dem einen oder anderen wieder:\n🤍 Du wirst unruhig oder angespannt, wenn Nähe entsteht.\n🤍 Du funktionierst, statt zu fühlen.\n🤍 Du sehnst dich nach Verbindung, und etwas in dir weicht trotzdem zurück.\n\nAll das sind Hinweise auf einen Teil in dir, der früh gelernt hat, vorsichtig zu sein. Er hat dich lange beschützt. Er muss nicht weg. Er darf gesehen werden.\n\nDu bist nicht falsch, weil du kämpfst. Vielleicht war es lange nicht sicher, dich fallen zu lassen. Heute darf es anders werden: in deinem Tempo und mit Mitgefühl für dich.\n\nWichtig: Nähe zulassen heißt nicht, alles auszuhalten. Respektlosigkeit, Kontrolle oder Gewalt musst du nicht hinnehmen (Hilfetelefon 116 016).\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nWelcher dieser Punkte berührt dich gerade am meisten? Du darfst ihn mir gern in die Kommentare schreiben.",
+    "hashtags": [
+      "#naehe",
+      "#nervensystem",
+      "#beziehungsmuster",
+      "#selbstmitgefuehl",
+      "#traumasensibel"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
+    "ig": null,
+    "fehler": null
+  },
+  {
+    "id": "k70",
+    "typ": "karussell",
+    "quelle": "docs/content-posts.md#Karussell 70",
+    "titel": "Single und kein Fehler",
+    "format": "Mehrwert",
+    "angebot": "keins",
+    "kernthema": 4,
+    "fruehestens": "2026-12-16",
+    "termin": "2026-12-16",
+    "buchquelle": "buch-kapitel-1-single",
+    "dateien": [
+      "out/k70/01.jpg",
+      "out/k70/02.jpg",
+      "out/k70/03.jpg",
+      "out/k70/04.jpg",
+      "out/k70/05.jpg",
+      "out/k70/06.jpg"
+    ],
+    "caption": "„Vielleicht bin ich einfach nicht für Beziehungen gemacht.“\n\nWenn du lange Single bist, schleicht sich dieser Gedanke manchmal ein. Vielleicht an einem Sonntagabend, vielleicht nach einem Date, das sich wieder nicht richtig angefühlt hat.\n\nIch möchte dir etwas dazu sagen, das ich in meiner Arbeit immer wieder sehe: Es gibt nicht den einen Grund, warum jemand Single ist. Aber es gibt wiederkehrende Muster, und sie sind oft in frühen Bindungserfahrungen entstanden.\n\nManche Menschen sagen: „Niemand will mich.“ In diesem Satz liegt oft eine tiefe Angst vor Ablehnung. Vielleicht war emotionale Nähe früher kaum spürbar, und es ist das Gefühl entstanden: Mit mir stimmt etwas nicht.\n\nAndere sagen: „Ich will niemanden wirklich.“ Hier wurde Nähe eher als bedrohlich erlebt. Diese Menschen wirken oft unabhängig und klar, und doch lebt tief darunter dieselbe Sehnsucht nach sicherer Verbindung.\n\nBeides sind keine Schwächen. Es sind kluge Strategien, die dein Nervensystem entwickelt hat, um dich zu schützen. Du bist nicht Single, weil etwas mit dir nicht stimmt, sondern weil ein Teil in dir gelernt hat, vorsichtig zu sein. Und das ist okay.\n\nWenn du magst, frag dich heute ganz ohne Urteil: Welcher der beiden Sätze klingt vertrauter für mich? Und wovor möchte er mich vielleicht schützen?\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nWelcher Satz ist eher deiner? Schreib ihn mir gern in die Kommentare 🤍",
+    "hashtags": [
+      "#singleleben",
+      "#bindungsangst",
+      "#beziehungsmuster",
+      "#selbstwert",
+      "#traumasensibel"
+    ],
+    "status": "neu",
+    "geplant": null,
+    "qa": null,
     "ig": null,
     "fehler": null
   },
@@ -5094,7 +5107,7 @@
       "out/v16/v16.mp4",
       "out/v16/v16-cover.jpg"
     ],
-    "caption": "Du bist nicht Single, weil mit dir etwas nicht stimmt.\n\nVielleicht hat ein Teil in dir einfach früh gelernt, vorsichtig zu sein. Weil Nähe einmal wehgetan hat oder weil niemand da war, der dich gehalten hat. Dieser Teil wollte dich schützen, und das hat er gut gemacht.\n\nDas Schöne ist: Wenn du dich heute Schritt für Schritt auf echte Verbindung einlässt, verlierst du dich nicht. Du findest dich. Du gewinnst Vertrauen in dich selbst, Nähe, die nährt und nicht verletzt, und ein Leben, das du wirklich fühlst.\n\nDiese Zeilen stammen aus dem ersten Kapitel meines Buches, und ich lese sie dir hier selbst vor.\n\nWenn du magst, frag dich heute: Wovor möchte mein Schutz mich bewahren? Und was bräuchte ich, um mich ein kleines Stück weiter zu öffnen?\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nWas berührt dich an diesen Zeilen? Schreib es mir gern in die Kommentare 🤍",
+    "caption": "Du bist nicht Single, weil mit dir etwas nicht stimmt.\n\nVielleicht hat ein Teil in dir einfach früh gelernt, vorsichtig zu sein. Weil Nähe einmal wehgetan hat oder weil niemand da war, der dich gehalten hat. Dieser Teil wollte dich schützen, und das hat er gut gemacht.\n\nDas Schöne ist: Wenn du dich heute Schritt für Schritt auf echte Verbindung einlässt, verlierst du dich nicht. Du findest dich. Du gewinnst Vertrauen in dich selbst, Nähe, die nährt und nicht verletzt, und ein Leben, das du wirklich fühlst.\n\nDiese Zeilen stammen aus dem ersten Kapitel meines Buches, und ich lese sie dir hier selbst vor.\n\nWenn du magst, frag dich heute: Wovor möchte mein Schutz mich bewahren? Und was bräuchte ich, um mich ein kleines Stück weiter zu öffnen?\n\nWichtig: Nähe zulassen heißt nicht, alles auszuhalten. Respektlosigkeit, Kontrolle oder Gewalt musst du nicht hinnehmen (Hilfetelefon 116 016).\n\nFolge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.\n\nWas berührt dich an diesen Zeilen? Schreib es mir gern in die Kommentare 🤍",
     "hashtags": [
       "#singleleben",
       "#selbstliebe",
@@ -5102,48 +5115,9 @@
       "#nervensystem",
       "#traumasensibel"
     ],
-    "status": "abgelehnt",
+    "status": "neu",
     "geplant": null,
-    "qa": {
-      "verdikt": "abgelehnt",
-      "gruende": [
-        "GRENZE: Die Caption rät dazu, sich auf echte Verbindung einzulassen, Nähe zuzulassen und sich „ein kleines Stück weiter zu öffnen“. Frame 4 sagt: „einlässt, verlierst du dich nicht“. Das betrifft genau die Entscheidung, sich einem Gegenüber zu öffnen. Ein Hinweis, dass Respektlosigkeit, Kontrolle und Gewalt kein Muster sind, das man aushalten muss, fehlt in der Caption und auf den Bildern."
-      ],
-      "am": "2026-12-12T09:29:53.824Z"
-    },
-    "ig": null,
-    "fehler": null
-  },
-  {
-    "id": "v05",
-    "typ": "reel",
-    "quelle": "data/stimm-reels.json#v05",
-    "buchquelle": "stimme",
-    "titel": "Ich will niemanden wirklich",
-    "angebot": "keins",
-    "kernthema": 2,
-    "serie": null,
-    "fruehestens": "2026-12-17",
-    "termin": "2026-12-17",
-    "dateien": [
-      "out/v05/v05.mp4",
-      "out/v05/v05-cover.jpg"
-    ],
-    "caption": "„Ich will niemanden wirklich.“ Hinter diesem Satz steckt oft ein anderer Schutzmechanismus.\n\nNähe wurde irgendwann als bedrohlich erlebt. Menschen mit diesem Muster wirken oft unabhängig, kontrolliert oder emotional distanziert. Doch tief darunter lebt dieselbe Sehnsucht: nach sicherer Verbindung, ohne Überforderung oder Schmerz.\n\nWeder „Niemand will mich“ noch „Ich will niemanden“ ist eine Schwäche. Beides sind kluge, lebenswichtige Strategien, die dein Nervensystem entwickelt hat, um dich zu schützen. Sie verdienen Mitgefühl, keine Selbstverurteilung.\n\nFolge @ninahoemmencoaching, wenn du deinen Schutz besser verstehen willst.\n\nWelcher der beiden Sätze klingt eher nach dir? 💬",
-    "hashtags": [
-      "#nähe",
-      "#schutzmuster",
-      "#singleleben",
-      "#nervensystem",
-      "#traumasensibel"
-    ],
-    "status": "geprueft",
-    "geplant": null,
-    "qa": {
-      "verdikt": "ok",
-      "gruende": [],
-      "am": "2026-12-12T09:29:56.765Z"
-    },
+    "qa": null,
     "ig": null,
     "fehler": null
   }

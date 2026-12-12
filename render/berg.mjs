@@ -44,7 +44,7 @@ function coverMitFoto(pg, p, PH) {
     `<div class="photo" style="height:${fy + 120}px;background-image:url('${fotoUrl(p)}');background-position:center 22%;filter:saturate(.9)"></div>` +
     `<div class="shade" style="left:-260px;top:${fy}px;width:1600px;height:1400px;border-radius:50%;background:${F.grau}"></div>` +
     `<div class="hd" style="left:100px;top:${fy + 90}px;width:840px;font-size:${fs1}px">${head}</div>` + sub +
-    blume(90, PH - 230, 130) + marke(PH))
+    marke(PH))
 }
 
 function coverText(pg, PH) {
@@ -71,7 +71,7 @@ function textSeite(pg, PH, i, nPages) {
     : `<div style="width:120px;height:3px;background:${F.salbei};opacity:.7;margin-bottom:48px"></div><div style="font-weight:500;letter-spacing:-.01em;line-height:1.3;font-size:${px}px">${esc(t)}</div>`
   return html(PH, bg,
     `<div style="position:absolute;left:110px;right:110px;top:140px;bottom:300px;display:flex;flex-direction:column;justify-content:center">${inner}</div>` +
-    blume(90, PH - 250, 140) + `<div class="sub" style="right:64px;top:64px;font-size:28px">${i} / ${nPages}</div>` + marke(PH))
+    blume(90, PH - 250, 140) + marke(PH))
 }
 
 export async function buildBerg(eng, post, outDir, { seed = post.nr, PH = 1350 } = {}) {

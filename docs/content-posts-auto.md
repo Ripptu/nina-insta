@@ -1929,6 +1929,8 @@ All das sind Hinweise auf einen Teil in dir, der früh gelernt hat, vorsichtig z
 
 Du bist nicht falsch, weil du kämpfst. Vielleicht war es lange nicht sicher, dich fallen zu lassen. Heute darf es anders werden: in deinem Tempo und mit Mitgefühl für dich.
 
+Wichtig: Nähe zulassen heißt nicht, alles auszuhalten. Respektlosigkeit, Kontrolle oder Gewalt musst du nicht hinnehmen (Hilfetelefon 116 016).
+
 Folge @ninahoemmencoaching für ein tieferes Verständnis für dich und deine Beziehungen.
 
 Welcher dieser Punkte berührt dich gerade am meisten? Du darfst ihn mir gern in die Kommentare schreiben.
