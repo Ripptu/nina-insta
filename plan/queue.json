@@ -4975,9 +4975,13 @@
       "#beziehungsmuster",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-12T08:46:42.903Z"
+    },
     "ig": null,
     "fehler": null
   }
