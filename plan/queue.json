@@ -5020,9 +5020,13 @@
       "#selbstannahme",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-12T09:31:49.614Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -5053,9 +5057,13 @@
       "#selbstmitgefuehl",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-12T09:31:51.059Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -5086,9 +5094,13 @@
       "#selbstwert",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-12T09:31:50.667Z"
+    },
     "ig": null,
     "fehler": null
   },
@@ -5115,9 +5127,13 @@
       "#nervensystem",
       "#traumasensibel"
     ],
-    "status": "neu",
+    "status": "geprueft",
     "geplant": null,
-    "qa": null,
+    "qa": {
+      "verdikt": "ok",
+      "gruende": [],
+      "am": "2026-12-12T09:31:51.466Z"
+    },
     "ig": null,
     "fehler": null
   }
